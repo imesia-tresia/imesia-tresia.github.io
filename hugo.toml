@@ -1,3 +1,4 @@
 baseURL = 'https://imesia-tresia.org/'
-languageCode = 'ja'
+locale = 'ja'
 title = 'Imesia–Tresia Action Theory'
+theme = 'hextra'
