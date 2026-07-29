@@ -1,4 +1,20 @@
 baseURL = 'https://imesia-tresia.org/'
-locale = 'ja'
-title = 'Imesia–Tresia Action Theory'
+title = 'Imesia-Tresia Action Theory'
 theme = 'hextra'
+
+defaultContentLanguage = 'ja'
+defaultContentLanguageInSubdir = false
+
+[languages]
+
+  [languages.ja]
+    label = 'Japanese'
+    locale = 'ja'
+    title = 'Imesia-Tresia Action Theory'
+    weight = 1
+
+  [languages.en]
+    label = 'English'
+    locale = 'en'
+    title = 'Imesia-Tresia Action Theory'
+    weight = 2
