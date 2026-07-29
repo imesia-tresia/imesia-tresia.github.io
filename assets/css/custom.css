@@ -1,0 +1,28 @@
+/* Page title box */
+.page-title-box {
+    border: 2px solid currentColor;
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.page-title-box h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.page-title-box .subtitle {
+    margin-top: 0.4rem;
+    font-size: 1.1rem;
+    opacity: 0.7;
+}
+
+/* Page title */
+.content > h1:first-child {
+  font-size: 2.5rem;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid currentColor;
+  margin-bottom: 2rem;
+}

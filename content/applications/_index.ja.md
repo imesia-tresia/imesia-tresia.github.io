@@ -1,5 +1,0 @@
----
-title: "Applications"
----
-
-# Applications

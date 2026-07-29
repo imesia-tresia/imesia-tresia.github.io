@@ -18,3 +18,38 @@ defaultContentLanguageInSubdir = false
     locale = 'en'
     title = 'Imesia-Tresia Action Theory'
     weight = 2
+
+[[menu.main]]
+name = "Concepts"
+pageRef = "/concepts"
+weight = 10
+
+[[menu.main]]
+name = "FI-SCI-FI"
+pageRef = "/fi-sci-fi"
+weight = 20
+
+[[menu.main]]
+name = "Fiction"
+pageRef = "/fiction"
+weight = 30
+
+[[menu.main]]
+name = "Theory"
+pageRef = "/theory"
+weight = 40
+
+[[menu.main]]
+name = "Applications"
+pageRef = "/applications"
+weight = 50
+
+[[menu.main]]
+name = "Stories"
+pageRef = "/stories"
+weight = 60
+
+[[menu.main]]
+name = "Notes"
+pageRef = "/notes"
+weight = 70
