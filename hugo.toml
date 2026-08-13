@@ -25,8 +25,8 @@ pageRef = "/concepts"
 weight = 10
 
 [[menu.main]]
-name = "FI-SCI-FI"
-pageRef = "/methology"
+name = "Fiction-Science-Fiction Mmethodology"
+pageRef = "/methodology"
 weight = 20
 
 [[menu.main]]

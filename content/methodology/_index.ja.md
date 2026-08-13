@@ -12,7 +12,7 @@ title: "Fition-Science-Fiction Methology"
 
 **Fiction-Science**
 
-本HPにおけるフィクションサイエンス（Fiction Science, FS）は、ただの設定としての科学や、科学の延長としてSFの物理や魔法を考える通常のFSとは異なる。魔法作用を物理現象として数値的に計算、シミュレーション可能なものとして体系化するものである。本HPのメインタイトルである、象造遷造作用論（Imesia-Tresia Action Theory, ITAT）は、最適解や厳密解として提示するものではなく、FSの一つのモデルケースとして取り上げる。
+本HPにおけるフィクションサイエンス（Fiction-Science, FS）は、ただの設定としての科学や、科学の延長としてSFの物理や魔法を考える通常のFSとは異なる。魔法作用を物理現象として数値的に計算、シミュレーション可能なものとして体系化するものである。本HPのメインタイトルである、象造遷造作用論（Imesia-Tresia Action Theory, ITAT）は、最適解や厳密解として提示するものではなく、FSの一つのモデルケースとして取り上げる。
 
 **Fiction-Science-Fiction**
 
