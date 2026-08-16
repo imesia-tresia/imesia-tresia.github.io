@@ -20,12 +20,12 @@ defaultContentLanguageInSubdir = false
     weight = 2
 
 [[menu.main]]
-name = "Concepts"
-pageRef = "/concepts"
+name = "背景と問題提起"
+pageRef = "/bkg"
 weight = 10
 
 [[menu.main]]
-name = "Fiction-Science-Fiction Mmethodology"
+name = "フィクション-サイエンス-フィクション方法論"
 pageRef = "/methodology"
 weight = 20
 
