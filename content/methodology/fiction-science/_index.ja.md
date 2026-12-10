@@ -67,4 +67,4 @@ $$S_{\mathrm{form}}(M) = \frac{1}{1 + \exp\left[ -(M - M_{\mathrm{c}})/\Delta M 
 
 ## ITAT との関係
 
-本サイトの主題である象造遷造相互作用論（Imesia-Tresia Action Theory, ITAT）は、「物理法則に従順な魔法」という架空現象から Fi-Sci によって導出した FS です。最適解や唯一の解として示すものではなく、FS を構築する一つのモデルケースとして位置付けています。詳しくは [Theory]({{< relref "/theory" >}}) をご覧ください。
+本サイトの主題である象造遷造作用論（Imesia-Tresia Action Theory, ITAT）は、「物理法則に従順な魔法」という架空現象から Fi-Sci によって導出した FS です。最適解や唯一の解として示すものではなく、FS を構築する一つのモデルケースとして位置付けています。詳しくは [Theory]({{< relref "/theory" >}}) をご覧ください。

@@ -19,40 +19,77 @@ defaultContentLanguageInSubdir = false
     title = 'Imesia-Tresia Action Theory'
     weight = 2
 
-[[menu.main]]
+# メニューは言語ごとに定義する
+[[languages.ja.menus.main]]
 name = "背景と問題提起"
 pageRef = "/bkg"
 weight = 10
 
-[[menu.main]]
+[[languages.ja.menus.main]]
 name = "SCFSF方法論"
 pageRef = "/methodology"
 weight = 20
 
-[[menu.main]]
+[[languages.ja.menus.main]]
 name = "Fiction"
 pageRef = "/fiction"
 weight = 30
 
-[[menu.main]]
+[[languages.ja.menus.main]]
 name = "Theory"
 pageRef = "/theory"
 weight = 40
 
-[[menu.main]]
+[[languages.ja.menus.main]]
 name = "Applications"
 pageRef = "/applications"
 weight = 50
 
-[[menu.main]]
+[[languages.ja.menus.main]]
 name = "Stories"
 pageRef = "/stories"
 weight = 60
 
-[[menu.main]]
+[[languages.ja.menus.main]]
 name = "Notes"
 pageRef = "/notes"
 weight = 70
+
+[[languages.en.menus.main]]
+name = "Background"
+pageRef = "/bkg"
+weight = 10
+
+[[languages.en.menus.main]]
+name = "SCFSF Methodology"
+pageRef = "/methodology"
+weight = 20
+
+[[languages.en.menus.main]]
+name = "Fiction"
+pageRef = "/fiction"
+weight = 30
+
+[[languages.en.menus.main]]
+name = "Theory"
+pageRef = "/theory"
+weight = 40
+
+[[languages.en.menus.main]]
+name = "Applications"
+pageRef = "/applications"
+weight = 50
+
+[[languages.en.menus.main]]
+name = "Stories"
+pageRef = "/stories"
+weight = 60
+
+[[languages.en.menus.main]]
+name = "Notes"
+pageRef = "/notes"
+weight = 70
+
 # 数式（KaTeX）：Markdown 中の LaTeX を Hugo が壊さないよう、パススルー拡張を有効にする
 # ブロック数式は $$...$$ または \[...\]、インライン数式は \(...\) または $...$
 [markup.goldmark.extensions.passthrough]
