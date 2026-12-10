@@ -2,3 +2,13 @@
 /resources/_gen/
 /.hugo_build.lock
 *.bak
+/notes/
+/note_drafts_01/
+/note_build/
+
+# Agent guide files (local only)
+/AGENTS.md
+/CLAUDE.md
+/PROJECT_OVERVIEW.md
+/THEORY_OVERVIEW.md
+/ARTICLE_GUIDE.md

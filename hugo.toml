@@ -25,7 +25,7 @@ pageRef = "/bkg"
 weight = 10
 
 [[menu.main]]
-name = "フィクション-サイエンス-フィクション方法論"
+name = "SCFSF方法論"
 pageRef = "/methodology"
 weight = 20
 
@@ -53,3 +53,11 @@ weight = 60
 name = "Notes"
 pageRef = "/notes"
 weight = 70
+# 数式（KaTeX）：Markdown 中の LaTeX を Hugo が壊さないよう、パススルー拡張を有効にする
+# ブロック数式は $$...$$ または \[...\]、インライン数式は \(...\) または $...$
+[markup.goldmark.extensions.passthrough]
+enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]'], ['$$', '$$']]
+inline = [['\(', '\)'], ['$', '$']]
