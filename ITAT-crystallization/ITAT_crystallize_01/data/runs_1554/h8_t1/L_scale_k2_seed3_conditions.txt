@@ -1,0 +1,80 @@
+# 実行条件
+開始       : 2026-11-26 22:24:56
+プログラム : C:\vscodes\imesia\codes\ver1.3.06
+環境       : python 3.10.6 / numpy 2.2.6 / matplotlib 3.10.9 / pillow 12.3.0 / imageio 2.38.0 / imageio-ffmpeg 0.8.1
+乱数シード : 3 (指定)
+  → InitConfig(rng_seed=この値) で同じ初期配置・同じ乱数列を再現できる
+
+[InitConfig]
+  size = 100
+  mole_a = 500
+  mole_b = 500
+  seed_size = 4
+  seed_x = 48
+  seed_y = 48
+  seed_pattern = 'random'
+  particle_layout = 'mix'
+  region_a = None
+  region_b = None
+  rng_seed = 3
+
+[PhysicsConfig]
+  processes = ['diffusion', 'adsorption', 'growth', 'dissolution']
+  kinetics = KineticsParams(model='metropolis', kT=3.0, delta_mu={'A': 0.0, 'B': 0.0}, nu_attach=1.0, nu_detach=1.0)
+  diffusion = DiffusionParams(adsorbed_mobile=True)
+  dissolution = DissolutionParams(every=1, return_to_solution=True, beta=0.5, e0=0.0, exposed_gamma=1.5, contact_alpha=0.5, attempts_per_step=5, per_surface=None)
+  growth = GrowthParams(beta=0.1, e0=0.0, contact_alpha=0.3)
+  perturbations = []
+  actions =   (O|Imesia⟩ の作用。[...] は作用点)
+    FieldObserver(target=None, label='obs_base') ['attach.probability']
+    DetachObserver(source=<simulation.candidates.field.FieldQ object at 0x000001EAA769DC30>, label='det_pre', count_outcome=False, hooks=('detach.probability',)) ['detach.probability']
+    FieldDetach(kappa=2.0, form='scale', label='act', target=None) ['detach.probability']
+    FieldObserver(target=None, label='obs_abs') ['attach.probability']
+    RelationObserver(relation={(-1, 1): 1.0, (1, 1): -1.0, (-1, -1): -1.0, (1, -1): 1.0}, label='obs_rel') ['attach.probability']
+    DetachObserver(source=<simulation.candidates.field.FieldQ object at 0x000001EAA769DB40>, label='det_post', count_outcome=True, hooks=('detach.probability', 'detach.destination')) ['detach.probability', 'detach.destination']
+
+[相互作用表] (dx, dy) は数学の座標(x 右, y 上)。エネルギーは負ほど安定
+shell    direction  (dx, dy)        AA      AB      BB
+first    up         (0, 1)       -2.50   -2.50   -2.50
+first    down       (0, -1)      -2.50   -2.50   -2.50
+first    left       (-1, 0)      -2.50   -2.50   -2.50
+first    right      (1, 0)       -2.50   -2.50   -2.50
+second   up2        (0, 2)        4.08   -5.92    4.08
+second   down2      (0, -2)       4.08   -5.92    4.08
+second   left2      (-2, 0)       4.08   -5.92    4.08
+second   right2     (2, 0)        4.08   -5.92    4.08
+
+[多体項]
+  clusters: 4-body (2x2) K=-3
+  ClusterTerm(shape=(2, 2), K=-3.0, offsets=None, name='')
+
+[OutputConfig]
+  steps = 10000
+  show = False
+  show_initial = False
+  interval = 1
+  cmap = 'bwr'
+  save_png = True
+  save_gif = False
+  save_mp4 = False
+  save_tif = False
+  record_every = 10
+  output_dir = WindowsPath('C:/vscodes/imesia/codes/ver1.3.06/recipes/candidates/output/h8_t1')
+  name = 'L_scale_k2_seed3'
+  fps = 20
+  scale = 4
+  mp4_quality = 9
+  tif_mode = 'raw'
+  progress_every = 0
+  save_conditions = True
+  add_timestamp = False
+  domain_window = 8
+
+[結果]
+  steps: 10000
+  経過時間: 117.3 s
+  最終状態: {'free_A': 94, 'free_B': 86, 'crystal_A': 415, 'crystal_B': 421}
+  order: pattern=checker2   dist=0.46 h1=+0.10 v1=-0.02 h2=-0.56 v2=-0.98 du=-0.05 dd=+0.05
+  局所判定: domains (8x8, 10 窓): checker2 60% / dstripe2 30% / checker3 10%
+  作用ログ(補助的な記録): {'obs_base': {'n': 43948, 'sum_p': 35328.67073035655, 'sum_pq': -5025.669362630989}, 'obs_abs': {'n': 43948, 'sum_p': 35328.67073035655, 'sum_pq': -5025.669362630989}, 'obs_rel': {'n': 43948, 'sum_p': 35328.67073035655, 'sum_pq': np.float64(288.24066618917755)}, 'det_pre': {'n': 3488123, 'sum_p': 112536.66569679472, 'sum_pq': 102369.3297021088, 'n_detached': None, 'hist': {-1.0: [858435, 5083.667996671991, 0], 1.0: [2629688, 107452.99769940163, 0]}}, 'act': {'n': 3488123, 'n_p0': 0, 'active': 3488123, 'sum_q': 1771253.0, 'n_q0': 0, 'sum_mod': -3542506.0, 'sum_dp': -78002.82699337376, 'clip_hi': 5877, 'clip_lo': 0}, 'det_post': {'n': 3488123, 'sum_p': 34533.83870271572, 'sum_pq': -5449.474946162988, 'n_detached': 34430, 'hist': {-1.0: [858435, 19991.656824273927, 19944], 1.0: [2629688, 14542.181878378524, 14486]}}}
+  保存したファイル: ['L_scale_k2_seed3_initial.png', 'L_scale_k2_seed3_final.png']

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# run.py の出力
+/output/
+
+# 計算や確かめを回し直したときの出力(結果の写しは results/、原データは data/)
+experiments/**/output/
+checks/**/output/
+recipes/**/output/
+
+# OS・エディタ
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# tools/audit のスクリプトを回し直したときの出力(当時の出力は tools/audit/results/)
+/tools/audit/*.csv
+/tools/audit/*.png

@@ -1,0 +1,77 @@
+# 実行条件
+開始       : 2026-11-26 19:33:54
+プログラム : C:\vscodes\imesia\codes\ver1.3.04
+環境       : python 3.10.6 / numpy 2.2.6 / matplotlib 3.10.9 / pillow 12.3.0 / imageio 2.38.0 / imageio-ffmpeg 0.8.1
+乱数シード : 1 (指定)
+  → InitConfig(rng_seed=この値) で同じ初期配置・同じ乱数列を再現できる
+
+[InitConfig]
+  size = 100
+  mole_a = 500
+  mole_b = 500
+  seed_size = 4
+  seed_x = 48
+  seed_y = 48
+  seed_pattern = 'random'
+  particle_layout = 'mix'
+  region_a = None
+  region_b = None
+  rng_seed = 1
+
+[PhysicsConfig]
+  processes = ['diffusion', 'adsorption', 'growth', 'dissolution']
+  kinetics = KineticsParams(model='metropolis', kT=3.0, delta_mu={'A': 0.0, 'B': 0.0}, nu_attach=1.0, nu_detach=1.0)
+  diffusion = DiffusionParams(adsorbed_mobile=True)
+  dissolution = DissolutionParams(every=1, return_to_solution=True, beta=0.5, e0=0.0, exposed_gamma=1.5, contact_alpha=0.5, attempts_per_step=5, per_surface=None)
+  growth = GrowthParams(beta=0.1, e0=0.0, contact_alpha=0.3)
+  perturbations = []
+  actions =   (O|Imesia⟩ の作用。[...] は作用点)
+    RelationObserver(relation={(-1, 1): 1.0, (1, 1): -1.0, (-1, -1): -1.0, (1, -1): 1.0}, label='obs_base') ['attach.probability']
+    RelationAttach(kappa=4.0, form='scale', label='act', target='dstripe2', relation={(-1, 1): 1.0, (1, 1): -1.0, (-1, -1): -1.0, (1, -1): 1.0}) ['attach.probability']
+    RelationObserver(relation={(-1, 1): 1.0, (1, 1): -1.0, (-1, -1): -1.0, (1, -1): 1.0}, label='observer') ['attach.probability']
+
+[相互作用表] (dx, dy) は数学の座標(x 右, y 上)。エネルギーは負ほど安定
+shell    direction  (dx, dy)        AA      AB      BB
+first    up         (0, 1)       -2.50   -2.50   -2.50
+first    down       (0, -1)      -2.50   -2.50   -2.50
+first    left       (-1, 0)      -2.50   -2.50   -2.50
+first    right      (1, 0)       -2.50   -2.50   -2.50
+second   up2        (0, 2)        4.08   -5.92    4.08
+second   down2      (0, -2)       4.08   -5.92    4.08
+second   left2      (-2, 0)       4.08   -5.92    4.08
+second   right2     (2, 0)        4.08   -5.92    4.08
+
+[多体項]
+  clusters: 4-body (2x2) K=-3
+  ClusterTerm(shape=(2, 2), K=-3.0, offsets=None, name='')
+
+[OutputConfig]
+  steps = 10000
+  show = False
+  show_initial = False
+  interval = 1
+  cmap = 'bwr'
+  save_png = True
+  save_gif = False
+  save_mp4 = False
+  save_tif = False
+  record_every = 10
+  output_dir = WindowsPath('C:/vscodes/imesia/codes/ver1.3.04/recipes/candidates/output/h6_t1')
+  name = 'Cx_k4_seed1'
+  fps = 20
+  scale = 4
+  mp4_quality = 9
+  tif_mode = 'raw'
+  progress_every = 0
+  save_conditions = True
+  add_timestamp = False
+  domain_window = 8
+
+[結果]
+  steps: 10000
+  経過時間: 75.0 s
+  最終状態: {'free_A': 108, 'free_B': 99, 'crystal_A': 400, 'crystal_B': 409}
+  order: pattern=dstripe2   dist=0.07 h1=-0.00 v1=+0.01 h2=-0.98 v2=-0.97 du=-0.96 dd=+0.97
+  局所判定: domains (8x8, 30 窓): dstripe2 100%
+  作用ログ(補助的な記録): {'obs_base': {'n': 23206, 'sum_p': 15160.071549955192, 'sum_pq': np.float64(1259.8771786673672)}, 'act': {'n': 23206, 'n_p0': 0, 'active': 19991, 'sum_q': -3038.0, 'n_q0': 3215, 'sum_mod': -12152.0, 'sum_dp': -3639.246895019239, 'clip_hi': 7927, 'clip_lo': 0}, 'observer': {'n': 23206, 'sum_p': 11520.824654937409, 'sum_pq': np.float64(3019.6992265896006)}}
+  保存したファイル: ['Cx_k4_seed1_initial.png', 'Cx_k4_seed1_final.png']

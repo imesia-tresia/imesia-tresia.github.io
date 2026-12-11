@@ -3,47 +3,61 @@ title: "Simulations"
 weight: 2
 ---
 
-## Purpose
+## Purpose and position
 
-We compute the [crystal growth model]({{< relref "/applications/models" >}}) numerically in Python and examine how crystal patterns change in a "world with magic." Rather than moving particles directly to target positions, we act only on how likely physically allowed transitions (diffusion, attachment, detachment) are to be chosen, and see how the final crystal structure changes as a result.
+This page explains the results of calculations that built the Imesia action into the [model]({{< relref "/applications/models" >}}) and explored what changes it produces in crystal growth.
 
-## What this simulation can confirm
+These calculations neither demonstrate the mechanism of the action in ITAT nor establish a classification of actions. They are a record of the stage at which a computational environment for trying the Imesia action was prepared, and exploration began of which actions change the order of crystals and how. They also do not show that magic exists in the real world.
 
-This simulation checks whether, inside a model that adopts ITAT, the behavior predicted from the theory appears. It does not demonstrate that magic exists in the real world, nor that ITAT itself is correct.
+## Calculation conditions
 
-If the results match the predictions, what can be said is: "under the definitions of ITAT and the concrete choices made for this model (the template, how the degree of correspondence is measured, the functional form of the action factor, and so on), the behavior derived from the theory actually appears." If they do not match, this gives a clue for re-examining either the process of deriving predictions from the theory or some choice made in the model.
+On the baseline setting T1 (a 100 × 100 lattice, 500 particles each of A and B, 10,000 steps), a total of 1,554 calculations were run, combining action conditions with random seeds. The strength of the action was varied in the range $\lambda = 0.5$ to $4$.
 
-## Predictions before calculation
-
-The value of a theory lies in whether it can predict results before calculating. We therefore record here, before running the calculations, the predictions derived from ITAT. As a premise, the degree of correspondence is evaluated with reference to the destination of the Tresia edge (the definition added in [Extensions of the Action]({{< relref "/theory/extensions" >}})).
-
-| | Imesia without a destination (symmetric action) | Imesia with a destination (asymmetric action) |
+| Where the action was applied | Imesia | Runs |
 | --- | --- | --- |
-| **Reversible growth** | Equilibrium is only reached faster; the pattern finally settled into does not change | The settled pattern itself shifts toward the template |
-| **Irreversible growth** | As long as Imesia boosts particular attachments, the chosen attachments are fixed as they are, leaving traces in the pattern | The pattern is biased toward the envisioned shape. Thermodynamics does not forbid this bias |
+| H2 (direction of diffusion) | Relation table R, control | 270 |
+| H6 (attachment probability) | Relation table R, control | 390 |
+| H6 (attachment probability) | Absolute coordinates T | 540 |
+| H8 (detachment probability) | Absolute coordinates T | 354 |
 
-From these predictions follows the character that magic obedient to physical laws easily biases outcomes in processes without reverse transitions, where an outcome once decided stays fixed, while in processes that settle into equilibrium, a symmetric action leaves no trace. This is a property of the world, not anticipated at first, derived from the initial constraints through ITAT and thermodynamics.
+For the relation table R, all conditions gave an Imesia that desires diagonal stripes oriented \; for the absolute coordinates T, some conditions did. The absolute coordinates T also include conditions that desire horizontal stripes or a random arrangement.
+
+## Analysis methods
+
+From the images of the final crystals, the patterns and order were measured mainly by the following quantities.
+
+- **$\Gamma_{\mathrm{raw}}(r)$**: a quantity that looks, for each distance $r$, at how well the species of particles in the crystal follow a given pattern. A high $\Gamma_{\mathrm{raw}}(0)$ means that the species of particles throughout the crystal follow a single phase of that pattern. The influence of the crystal's shape is cancelled out.
+- **$\xi_{50}$**: an estimate of the size of regions whose phase is shifted (a conditional estimate).
+- Two-dimensional Fourier analysis and unit-cell matching.
+
+These analysis methods were used only after checking, on artificial boards with known answers, the limits of how accurately they can measure. In addition, the analysis tables for the 1,554 runs have been confirmed to be reproducible from the published data, identical down to the byte.
+
+## Observed facts
+
+![Representative crystals for four conditions](crystal_examples.png)
+
+*Figure: Representative examples for four conditions. For each condition, the run whose crystal size is closest to the median was chosen. From left: no action; H2 with relation table R ($\lambda = 4$); H6 with relation table R (suppressing type, $\lambda = 2$); H6 with absolute coordinates T (diagonal stripes oriented \, $\lambda = 4$). Red is A and blue is B in the crystal; particles in solution are omitted. Each panel shows the same 60 × 60 region of the board. Because the four conditions differ in where the action is applied, its strength, and its type, this is not a comparison in which only one factor is changed under otherwise identical conditions. Source: ITAT_crystallize_01 (CC BY 4.0).*
+
+- Without any action, diagonal stripes oriented \ and / coexist, and there are also regions with shifted phase.
+- With actions referring to the relation table R (H2, H6), the / orientation nearly disappeared under conditions with strength $\lambda \ge 1$, and the \ orientation became dominant. However, regions oriented \ but with shifted phase often remained, and the fraction of runs in which the phase was aligned across the whole crystal was 3 to 37% in most conditions (70% in one H6 condition).
+- With actions referring to the absolute coordinates T (H6), in conditions desiring the \ orientation with a sufficiently strong action ($\lambda \ge 1$ or $\lambda \ge 2$, depending on the type of action), the whole crystal became a single region oriented \ in 97 to 100% of runs.
+- With actions on the detachment probability (H8), the shape of the crystal changed greatly and became dendritic, and within it the order of the diagonal stripes nearly disappeared.
+- The selection of the orientation and phase of the pattern, and the size of regions and shape of the crystal, changed independently of each other.
+
+## Current interpretation (hypothesis)
 
 > [!NOTE]
-> When an asymmetric action is applied to reversible growth, whether shifting the equilibrium involves a thermodynamic cost is under consideration (see [Extensions of the Action]({{< relref "/theory/extensions" >}})). This simulation does not presuppose whether there is a cost.
+> The following is the current interpretation of the observed facts, not a confirmed conclusion.
 
-## Quantities evaluated
+The form of the information the action refers to (relations between particles, or positions on the board) may influence the level of order that is selected (orientation only, or phase as well). However, the results do not split cleanly into two (even with the relation table R, the phase was aligned in 70% of runs in one condition). Moreover, the actions compared also differ in strength, where they are applied, and the number of actions, so confounding remains.
 
-The generated patterns are evaluated by the following quantities.
+## Remaining questions
 
-- Similarity to the template
-- Similarity to the pattern the field naturally grows
-- An order parameter representing the symmetry of the pattern
-- Correlation of the arrangement of A and B
-- Fractal dimension representing the dendritic spread
+- For actions that select orientation, when and where during growth do regions with shifted phase form?
+- Comparing the relation table R and the absolute coordinates T after aligning the strength of the action and other factors.
 
-In addition, when an asymmetric action is applied to reversible growth, we compute the relative entropy between the distribution of the obtained configurations and the distribution without magic. This quantity is for examining numerically the estimate of the lower bound of the cost, which is under consideration (see [Extensions of the Action]({{< relref "/theory/extensions" >}})).
+## Simulation program and data
 
-## Phase diagram
+The source code, run conditions, and analysis data of the crystal growth simulation used in this study are published in the `ITAT-crystallization` folder of this site's GitHub repository. The calculations described on this page are in `ITAT_crystallize_01` within that folder. The code is under the MIT License, and the data, figures, and documents are under CC BY 4.0.
 
-Taking the mismatch between Imesia and Tresia (how much the template differs from the pattern the field prefers) on the horizontal axis and the strength of the action $\lambda$ on the vertical axis, we summarize which patterns appear as a phase diagram. In the region of small mismatch, magic is expected to work in the direction of reinforcing the pattern the field naturally grows. In the region of large mismatch, on the other hand, intermediate structures that become neither pattern, or a transition in which the pattern switches abruptly at some $\lambda$, may appear.
-
-## Results
-
-> [!NOTE]
-> The simulation results (pattern images, phase diagram) and their comparison with the predictions above are in preparation.
+[View on GitHub (ITAT-crystallization)](https://github.com/imesia-tresia/imesia-tresia.github.io/tree/main/ITAT-crystallization)

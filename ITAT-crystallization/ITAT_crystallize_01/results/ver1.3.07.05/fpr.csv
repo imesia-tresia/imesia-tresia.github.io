@@ -1,0 +1,7 @@
+﻿boards,condition,n,alpha,threshold_over_b,frac_boards_with_peak,max_S_over_b_mean,max_S_over_b_p99
+random_60,none,200,0.01,12.794,0.01,8.172,12.615
+random_100,none,200,0.01,13.815,0.01,9.315,13.695
+random_60,hann,200,0.01,12.794,0.02,8.011,13.131
+random_60,pad2,200,0.01,14.18,0.015,9.531,15.324
+shape_H8+random,none,200,0.01,13.815,0.0,9.061,12.894
+shape_T1+random,none,200,0.01,13.815,0.0,8.587,12.4

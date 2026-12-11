@@ -10,5 +10,5 @@ In this section, Imesia-Tresia Action Theory (ITAT), defined in [Theory]({{< rel
 The calculations here do not demonstrate magic in the real world. They check what phenomena occur in a world that adopts the ideas of ITAT.
 
 - [Models]({{< relref "/applications/models" >}}): the physical model into which ITAT is built (crystal growth), and its correspondence with each element of the theory
-- [Simulations]({{< relref "/applications/simulations" >}}): predictions made before calculation, the quantities evaluated, and the results
+- [Simulations]({{< relref "/applications/simulations" >}}): calculation conditions, analysis methods, observed facts, and the current interpretation
 - [Experiments]({{< relref "/applications/experiments" >}})

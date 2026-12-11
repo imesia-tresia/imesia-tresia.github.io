@@ -31,7 +31,7 @@ $$1 + \Phi_i = W_i^{\lambda}$$
 
 $\lambda = 0$ corresponds to casting no magic ($\Phi_i = 0$), $\lambda = 1$ to the tuning fork model itself (a weight of at most 2 times for a perfectly matching Tresia edge), and larger $\lambda$ represents a caster with a stronger action.
 
-Here, both giving the correction in multiplicative form and the functional form $W_i^{\lambda}$ are assumptions. Also, when $w_i = -1$, $W_i = 0$, which completely stops a physically allowed transition. Since there is room for debate over whether this is compatible with being "obedient to physical laws," the [Simulations]({{< relref "/applications/simulations" >}}) take the lower bound of $w_i$ slightly above $-1$, treating an opposing Imesia as strongly suppressing a transition but not stopping it.
+Here, both giving the correction in multiplicative form and the functional form $W_i^{\lambda}$ are assumptions. Also, when $w_i = -1$, $W_i = 0$, which completely stops a physically allowed transition. Whether this is compatible with being "obedient to physical laws" is open to debate.
 
 ## Scope of the basic action
 

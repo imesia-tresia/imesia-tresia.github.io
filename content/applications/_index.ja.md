@@ -10,5 +10,5 @@ toc: false
 ここで行う計算は、現実の世界で魔法を実証するものではありません。ITAT の考え方を採用した世界で、どのような現象が起こるかを確かめるものです。
 
 - [モデル]({{< relref "/applications/models" >}})：ITAT を組み込む物理モデル（結晶成長）と、理論の各要素との対応
-- [シミュレーション]({{< relref "/applications/simulations" >}})：計算前の予測、評価する量、結果
+- [シミュレーション]({{< relref "/applications/simulations" >}})：計算条件、解析の方法、観測した事実、現時点の解釈
 - [実験]({{< relref "/applications/experiments" >}})

@@ -1,0 +1,18 @@
+# 実行情報 h8_t1.py
+started: 2026-11-26 21:59:06
+mode: parallel
+workers: 12
+cpu_count: 20
+cases: 354
+ok: 354
+failed: 0
+total_s: 3504.4
+runs_per_min: 6.06
+run_s_mean: 117.4
+run_s_min: 39.7
+run_s_max: 188.4
+processes_used: 12
+peak_rss_gb: 0.67
+peak_system_used_gb: 13.17
+system_total_gb: 31.7
+mean_cpu%: 61.1

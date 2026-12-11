@@ -1,0 +1,17 @@
+{
+ "k": 1.8017413878705284,
+ "k_q25": 1.6169644457759218,
+ "k_q75": 2.049185334450056,
+ "n": 1200,
+ "source": "data/reference/verify_xi_boards.csv",
+ "c": 0.44,
+ "n_runs": 1554,
+ "workers": 12,
+ "seconds": 42.1,
+ "main_cells": [
+  "dstripe2",
+  "dstripe2r",
+  "hstripe2"
+ ],
+ "L_min": "c * k * N / r_c (条件つきの推定の目安。厳密な検出限界ではない)"
+}
