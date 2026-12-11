@@ -7,80 +7,31 @@ weight: 1
 
 As the first subject for applying ITAT to a concrete physical system, we chose crystal growth. The pattern of a crystal is determined by the accumulation of countless small transitions: particles diffuse, and attach to or detach from the surface. Each of these is a physically allowed transition, yet the final pattern changes depending on which transitions are chosen. This makes crystal growth a good match for ITAT's definition of magic, which "biases only how likely transitions are to be chosen."
 
-The model was developed in the following two stages.
+This section describes the model used in the calculations concretely enough that readers can reproduce its behavior in their heads. Each page separates **implementation** (what the code actually does) from **interpretation** (its physical and mathematical meaning). The descriptions of the implementation are kept consistent with the published code (`ITAT-crystallization/ITAT_crystallize_01`), and the relevant file names are given as evidence. The interpretations are our current view of how the model can be read; their correspondence with real materials has not been checked.
 
-1. **Building the baseline crystal growth model**: build a crystal growth model without the Imesia action, and prepare conditions under which particular crystal patterns form easily. This corresponds to Tresia in this model.
-2. **Trial implementation of the Imesia action**: without changing the interaction energies, add mechanisms that change only the probabilities or directions of transitions, and try where and how the action can be applied.
+## Three layers of the model
 
-The results of the calculations are explained in [Simulations]({{< relref "/applications/simulations" >}}).
+The model is easiest to understand when divided into the following three layers.
 
-## Baseline crystal growth model
+1. **The baseline crystal growth model (the Tresia side)**: two kinds of particles, A and B, perform random walks on a square lattice, attach stochastically when they touch the crystal, and detach stochastically from the crystal surface. The probabilities of attachment and detachment are determined by the local energy at that site. Depending on how the interactions between particles are given, conditions can be created under which particular patterns, such as checkerboards, stripes, and diagonal stripes, grow easily. This layer, which does not include the Imesia action, corresponds to Tresia in this model.
+2. **Trial implementation of the Imesia action**: mechanisms that change only the probabilities or directions of transitions, without touching the interaction energies, are inserted at fixed places (action points) in the baseline model. As the caster's Imesia, two forms were prepared: a **relation table R**, which states the "desired relations between particles" for each direction, and an **absolute-coordinate pattern T**, which states the "desired arrangement on the board" for each coordinate. These were applied at three action points: the direction of diffusion, the attachment probability, and the detachment probability. During development, we listed candidate places within one step where an action could be inserted and numbered them H1 to H9 in processing order. The three used here are **H2** (direction of diffusion), **H6** (attachment probability), and **H8** (detachment probability); only these three were used in the present calculations. The remaining candidates (orders, whether a move is allowed, adsorption, and where a detached particle goes) and the reasons they were set aside are given in [Implementation of the Imesia Action]({{< relref "/applications/models/imesia-action" >}}). The numbers themselves carry no meaning.
+3. **Analysis methods**: methods for measuring the pattern and order of the grown crystal numerically. We developed methods that distinguish not only the orientation of a pattern but also whether its phase (the positions of the stripes) is aligned, and how large the regions with shifted phase are.
 
-### Lattice and transitions
+The calculation conditions are explained in [Experiments]({{< relref "/applications/experiments" >}}), and the results in [Simulations]({{< relref "/applications/simulations" >}}).
 
-Two kinds of particles, A and B, diffuse on a 100 × 100 square lattice. A particle touching the crystal above, below, left, or right becomes a candidate for attachment and attaches stochastically. Particles on the surface of the crystal detach stochastically. Within one step, diffusion, adsorption, attachment, and detachment are processed in this order.
+## Pages in this section
 
-The probabilities of attachment and detachment are determined from the local energy $E$ at that site by the Metropolis rule.
+| Page | Content |
+| --- | --- |
+| [Lattice and States]({{< relref "/applications/models/lattice-model" >}}) | The lattice, particle states, initial configuration, the order of processing within one step, sequential updating, and boundaries |
+| [Random Walk]({{< relref "/applications/models/random-walk" >}}) | The rules of particle movement: which particles move, how, and what happens when they cannot move |
+| [Attachment and Detachment]({{< relref "/applications/models/attachment-detachment" >}}) | The adsorption check, the probabilities of attachment and detachment (Metropolis rule), the procedure for deciding them, and concrete numerical examples |
+| [Interactions and Patterns]({{< relref "/applications/models/interactions" >}}) | The local energy, the many-body term, which terms stabilize which patterns, and why the two diagonal stripes have the same energy in the baseline setting T1 shared by all experiments |
+| [Pseudo-Extended Hückel Rule]({{< relref "/applications/models/huckel-model" >}}) | The rule that builds direction-dependent interactions from a small number of parameters, and its presets |
+| [Implementation of the Imesia Action]({{< relref "/applications/models/imesia-action" >}}) | Action points, the two forms of Imesia (relation table R and absolute-coordinate pattern T), and the equations for the actions on the direction of diffusion, the attachment probability, and the detachment probability (H2, H6, H8) |
+| [Analysis Methods]({{< relref "/applications/models/analysis-methods" >}}) | The six indicators for classifying patterns, unit-cell matching, two-dimensional Fourier analysis, the shape-cancelled phase alignment $\Gamma_{\mathrm{raw}}(r)$, the domain-size estimate $\xi_{50}$ and its measurement floor $L_{\min}$; what each captures and what it cannot |
 
-$$P_{\mathrm{attach}} = \nu_{\mathrm{attach}} \min\left(1,\ e^{-(E - \Delta\mu_s)/kT}\right), \qquad P_{\mathrm{detach}} = \nu_{\mathrm{detach}} \min\left(1,\ e^{-(\Delta\mu_s - E)/kT}\right)$$
-
-$\Delta\mu_s$ is the chemical potential difference between solution and crystal for particle species $s$, $kT$ is the temperature, and $\nu$ is a factor for the trial frequency.
-
-### Interactions and patterns
-
-The interactions between particles are given by a "pseudo-extended Hückel rule," which builds direction-dependent interactions from a small number of parameters. A many-body term (four-body term) acting on 2 × 2 groups of sites can be added to this. By changing the combination of interactions, conditions can be created under which particular patterns, such as checkerboards, stripes, and diagonal stripes, grow easily.
-
-### Baseline setting T1
-
-The following setting (T1) is used as the baseline for the calculations.
-
-- An interaction aiming at a 2 × 2 checkerboard (checker2), with a four-body term $K = -3$ added.
-- Temperature $kT = 3$.
-
-In this setting, the two diagonal stripes, oriented \ and /, have the same energy, so neither is preferred. Without any action, regions of both orientations coexist in the crystal. This makes it easy to observe whether the Imesia action causes one of the orientations to be chosen.
-
-### Limitations of the model
-
-- Whether detailed balance holds for the system as a whole has not been checked (because of sequential updating, the asymmetry between the conditions for attachment and detachment, and so on).
-- Diffusion is a pure random walk, and free particles do not interact with each other.
-- The boundaries are not periodic. There is only one seed crystal, and the formation of new nuclei is not treated.
-- Steps have no correspondence to real time.
-
-## Trial implementation of the Imesia action
-
-### Rule of the implementation
-
-The Imesia action does not change the interaction energies; it changes only the probabilities or directions of transitions. Tests confirm that without any action, the calculation is exactly the same as the baseline model.
-
-### Two forms of Imesia
-
-As the caster's Imesia, the following two forms were tried.
-
-- **Relation table R**: the "desired relations" between particles, that is, whether the neighbor in a given direction should be of the same or the opposite species. This information does not depend on position and specifies the orientation of the pattern.
-- **Absolute coordinates T**: "what should be where" on the board. This information is attached to space itself and specifies not only the orientation of the pattern but also its phase (the positions of the stripes).
-
-For comparison, actions that do not depend on the pattern or the particle species (controls) were also prepared.
-
-### Where the action is applied
-
-| Label | Where the action is applied | Content |
-| --- | --- | --- |
-| H2 | Direction of diffusion | Changes how likely each of the four directions of movement is to be chosen, according to the match at the destination |
-| H6 | Attachment probability | Changes the probability of attachment according to the match of the attaching particle at that site |
-| H8 | Detachment probability | Changes the probability of detachment according to the match of a crystal particle at its current site |
-
-The labels are the names used during development. H2, H6, and H8 differ in where and how the Imesia action was tentatively built in; they are not a classification of kinds of action.
-
-### How the probabilities are changed
-
-How well a particle matches Imesia when placed at a site is expressed by the match $q$ (from $-1$ to $1$, or from $0$ to $1$). In H6 and H8, the baseline probability $p$ is multiplied by the following factor.
-
-$$p' = p \cdot \exp\left(\lambda (a + b\,q)\right)$$
-
-$\lambda$ is the strength of the action, and $(a, b)$ are constants determined by the type of action (a type that suppresses non-matching transitions, a type that increases matching transitions and decreases non-matching ones, and so on). In H2, the weights of the four directions are set to $\exp(\lambda q)$, and the direction is chosen after normalizing over the four directions.
-
-> [!NOTE]
-> In the published code, the strength of the action $\lambda$ is written as a variable named `kappa`. It is different from $\kappa_i$, which denotes the intrinsic transition rate constant of a Tresia edge in [Theory]({{< relref "/theory" >}}).
+Abbreviations and symbols are also collected in [Abbreviations and Symbols]({{< relref "/applications/glossary" >}}).
 
 ## Correspondence with the elements of ITAT
 
@@ -90,8 +41,14 @@ The following table separates what ITAT defines from the concrete choices made f
 | --- | --- | --- |
 | Tresia | A structure of states allowed by physical laws and the transition relations among them | A structure consisting of the transitions of diffusion, attachment, and detachment on the lattice |
 | Tresia edge $i$ | A relation allowing a transition between states | An individual direction of diffusion, an attachment, or a detachment |
-| Intrinsic transition propensity $\kappa_i$ | A physical property attached to a Tresia edge (before modulation) | The attachment and detachment probabilities $p$ determined by the Metropolis rule; the four directions of diffusion are equally likely |
-| Imesia | The structure of states and relations inside the caster | Relation table R, or absolute coordinates T |
-| Degree of correspondence $R_i$ | Correspondence between Imesia and a Tresia edge | The match $q$ |
-| Action factor $\Phi_i$ | The functional form is not uniquely determined | $1 + \Phi_i = \exp(\lambda (a + b\,q))$. This corresponds to $1 + \Phi_i = W_i^{\lambda}$ with $W_i = \exp(a + b\,q)$, a different choice from $W_i = 1 + w_i$ in the tuning fork model of [Resonance]({{< relref "/theory/resonance" >}}) |
-| Probability of being chosen $P_i$ | Normalized among competing Tresia edges | Only H2 normalizes over the four directions. H6 and H8 change the attachment and detachment probabilities one at a time, and any part outside 0 to 1 is clipped |
+| Intrinsic transition propensity $\kappa_i$ | A physical property attached to a Tresia edge (before modulation) | The attachment and detachment probabilities $p$ determined from the local energy by the Metropolis rule ([Attachment and Detachment]({{< relref "/applications/models/attachment-detachment" >}})); the four directions of diffusion are equally likely |
+| Imesia | The structure of states and relations inside the caster | Relation table R, or absolute-coordinate pattern T |
+| Degree of correspondence $R_i$ | Correspondence between Imesia and a Tresia edge | The match $q$: a number from $-1$ to $+1$ expressing how well a particle at a site fits the relation table R or the pattern T |
+| Action factor $\Phi_i$ | The functional form is not uniquely determined | $1 + \Phi_i = \exp(\lambda (a + b\,q))$. $\lambda$ is the strength of the action (0 means no action), and $a$ and $b$ are constants set for each type of action (suppressing, scaling, and so on). This corresponds to $1 + \Phi_i = W_i^{\lambda}$ with $W_i = \exp(a + b\,q)$, a different choice from $W_i = 1 + w_i$ in the tuning fork model of [Resonance]({{< relref "/theory/resonance" >}}) |
+| Probability of being chosen $P_i$ | Normalized among competing Tresia edges | Only the action on the direction of diffusion (H2) normalizes the weights of the four directions so that they sum to 1. The actions on the attachment probability (H6) and the detachment probability (H8) change the attachment or detachment probability for each trial, and any part outside the range 0 to 1 is clipped |
+
+As the last row shows, the actions on attachment and detachment (H6 and H8) are not a direct implementation of ITAT's equation for $P_i$ (normalization among competing Tresia edges). Each individual trial of attachment or detachment is a binary choice between "happens" and "does not happen," and a factor is multiplied onto its probability $p$. This difference, and how it affects the reading of the results, are explained in [Implementation of the Imesia Action]({{< relref "/applications/models/imesia-action" >}}).
+
+## How the model was developed
+
+The model was developed by first fixing the baseline crystal growth model without the Imesia action, and then inserting the Imesia action. The baseline model was fixed only after confirming that calculations without any action agree with the previous version down to every single particle. The mechanism for inserting actions is also guaranteed by tests to give exactly the same calculation as the baseline model when no action is applied. The history of development is in `docs/history/` of the published code.

@@ -15,8 +15,25 @@ The documentation is written in Japanese.
 理論の説明と、シミュレーションの概要・主な結果は、ホームページにあります。
 
 - 理論: https://imesia-tresia.org/theory/
+- 応用の概要: https://imesia-tresia.org/applications/
 - モデル: https://imesia-tresia.org/applications/models/
+  - 格子と状態: https://imesia-tresia.org/applications/models/lattice-model/
+  - ランダムウォーク: https://imesia-tresia.org/applications/models/random-walk/
+  - 付着と脱離: https://imesia-tresia.org/applications/models/attachment-detachment/
+  - 相互作用と模様: https://imesia-tresia.org/applications/models/interactions/
+  - 擬似拡張ヒュッケル則: https://imesia-tresia.org/applications/models/huckel-model/
+  - 象造作用の実装: https://imesia-tresia.org/applications/models/imesia-action/
+  - 解析手法: https://imesia-tresia.org/applications/models/analysis-methods/
+- 実験: https://imesia-tresia.org/applications/experiments/
+  - 初期条件(基準の設定 T1): https://imesia-tresia.org/applications/experiments/initial-conditions/
+  - 実験の設計(条件の一覧): https://imesia-tresia.org/applications/experiments/experimental-design/
 - シミュレーション: https://imesia-tresia.org/applications/simulations/
+  - 模様の形成: https://imesia-tresia.org/applications/simulations/pattern-formation/
+  - 象造作用の結果: https://imesia-tresia.org/applications/simulations/itat-action/
+  - 結果のまとめと解釈: https://imesia-tresia.org/applications/simulations/results/
+  - 制約と今後の課題: https://imesia-tresia.org/applications/simulations/limitations/
+
+ホームページの説明は、ITAT_crystallize_01 のコードとデータに合わせて書いています。説明とコードが食い違う場合は、コードの動作が正です。
 
 ## バージョンの構成
 

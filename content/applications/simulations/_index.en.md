@@ -1,63 +1,38 @@
 ---
 title: "Simulations"
-weight: 2
+weight: 3
 ---
 
 ## Purpose and position
 
-This page explains the results of calculations that built the Imesia action into the [model]({{< relref "/applications/models" >}}) and explored what changes it produces in crystal growth.
+This section explains the results of calculations that built the Imesia action into the [Models]({{< relref "/applications/models" >}}) and were run under the conditions defined in [Experiments]({{< relref "/applications/experiments" >}}).
 
 These calculations neither demonstrate the mechanism of the action in ITAT nor establish a classification of actions. They are a record of the stage at which a computational environment for trying the Imesia action was prepared, and exploration began of which actions change the order of crystals and how. They also do not show that magic exists in the real world.
 
-## Calculation conditions
+## Course of the investigation
 
-On the baseline setting T1 (a 100 × 100 lattice, 500 particles each of A and B, 10,000 steps), a total of 1,554 calculations were run, combining action conditions with random seeds. The strength of the action was varied in the range $\lambda = 0.5$ to $4$.
+The calculations and analyses proceeded in the following order. The pages are arranged so that they can be read in this order.
 
-| Where the action was applied | Imesia | Runs |
-| --- | --- | --- |
-| H2 (direction of diffusion) | Relation table R, control | 270 |
-| H6 (attachment probability) | Relation table R, control | 390 |
-| H6 (attachment probability) | Absolute coordinates T | 540 |
-| H8 (detachment probability) | Absolute coordinates T | 354 |
+1. **Check that the baseline model can create patterns** ([Pattern Formation]({{< relref "/applications/simulations/pattern-formation" >}})): with the baseline model without any action, we checked that the intended patterns, such as checkerboards, stripes, and diagonal stripes, grow depending on how the interactions are given. We then chose, as the baseline for comparing actions, a setting in which two diagonal stripes of equal energy (oriented \ and oriented /) grow mixed together. This baseline setting is called T1 ([Initial Conditions]({{< relref "/applications/experiments/initial-conditions" >}})).
+2. **Add actions and see whether the pattern becomes biased** ([Results of the Imesia Action]({{< relref "/applications/simulations/itat-action" >}})): on T1, actions were added at three action points, the direction of diffusion, the attachment probability, and the detachment probability (H2, H6, and H8 of the numbers H1 to H9 given to the candidate action points in processing order; only these three were calculated), for a total of 1554 calculations. The Imesia referred to by the actions took two forms: the relation table R, which states for each direction "what relation the neighbor should have," and the absolute-coordinate pattern T, which states for each coordinate "where on the board A or B should be." Comparing with control actions that do not depend on the pattern, we looked at how the orientation of the pattern, the phase (the positions of the stripes), and the amount and shape of the crystal change. Abbreviations and symbols are summarized in [Abbreviations and Symbols]({{< relref "/applications/glossary" >}}).
+3. **Organize and interpret across conditions** ([Summary and Interpretation]({{< relref "/applications/simulations/results" >}})): the observed facts and the current interpretations (hypotheses) are written separately.
+4. **Clarify what can and cannot be said** ([Limitations and Future Work]({{< relref "/applications/simulations/limitations" >}})): the limitations of the model, the analysis, and the experimental design, the scope of the claims, and future work are summarized.
 
-For the relation table R, all conditions gave an Imesia that desires diagonal stripes oriented \; for the absolute coordinates T, some conditions did. The absolute coordinates T also include conditions that desire horizontal stripes or a random arrangement.
+In the analysis, we measured separately not only the orientation of the pattern but also whether the phase (the positions of the stripes) is aligned, how large the regions with shifted phase are, and what shape the crystal has. The methods are described in [Analysis Methods]({{< relref "/applications/models/analysis-methods" >}}). These methods were used after checking, on artificial boards with known answers, how accurately they measure.
 
-## Analysis methods
+## Main observations
 
-From the images of the final crystals, the patterns and order were measured mainly by the following quantities.
+Detailed numbers and conditions are on each page. Only the main observations are listed here.
 
-- **$\Gamma_{\mathrm{raw}}(r)$**: a quantity that looks, for each distance $r$, at how well the species of particles in the crystal follow a given pattern. A high $\Gamma_{\mathrm{raw}}(0)$ means that the species of particles throughout the crystal follow a single phase of that pattern. The influence of the crystal's shape is cancelled out.
-- **$\xi_{50}$**: an estimate of the size of regions whose phase is shifted (a conditional estimate).
-- Two-dimensional Fourier analysis and unit-cell matching.
-
-These analysis methods were used only after checking, on artificial boards with known answers, the limits of how accurately they can measure. In addition, the analysis tables for the 1,554 runs have been confirmed to be reproducible from the published data, identical down to the byte.
-
-## Observed facts
-
-![Representative crystals for four conditions](crystal_examples.png)
-
-*Figure: Representative examples for four conditions. For each condition, the run whose crystal size is closest to the median was chosen. From left: no action; H2 with relation table R ($\lambda = 4$); H6 with relation table R (suppressing type, $\lambda = 2$); H6 with absolute coordinates T (diagonal stripes oriented \, $\lambda = 4$). Red is A and blue is B in the crystal; particles in solution are omitted. Each panel shows the same 60 × 60 region of the board. Because the four conditions differ in where the action is applied, its strength, and its type, this is not a comparison in which only one factor is changed under otherwise identical conditions. Source: ITAT_crystallize_01 (CC BY 4.0).*
-
-- Without any action, diagonal stripes oriented \ and / coexist, and there are also regions with shifted phase.
-- With actions referring to the relation table R (H2, H6), the / orientation nearly disappeared under conditions with strength $\lambda \ge 1$, and the \ orientation became dominant. However, regions oriented \ but with shifted phase often remained, and the fraction of runs in which the phase was aligned across the whole crystal was 3 to 37% in most conditions (70% in one H6 condition).
-- With actions referring to the absolute coordinates T (H6), in conditions desiring the \ orientation with a sufficiently strong action ($\lambda \ge 1$ or $\lambda \ge 2$, depending on the type of action), the whole crystal became a single region oriented \ in 97 to 100% of runs.
-- With actions on the detachment probability (H8), the shape of the crystal changed greatly and became dendritic, and within it the order of the diagonal stripes nearly disappeared.
-- The selection of the orientation and phase of the pattern, and the size of regions and shape of the crystal, changed independently of each other.
-
-## Current interpretation (hypothesis)
-
-> [!NOTE]
-> The following is the current interpretation of the observed facts, not a confirmed conclusion.
-
-The form of the information the action refers to (relations between particles, or positions on the board) may influence the level of order that is selected (orientation only, or phase as well). However, the results do not split cleanly into two (even with the relation table R, the phase was aligned in 70% of runs in one condition). Moreover, the actions compared also differ in strength, where they are applied, and the number of actions, so confounding remains.
-
-## Remaining questions
-
-- For actions that select orientation, when and where during growth do regions with shifted phase form?
-- Comparing the relation table R and the absolute coordinates T after aligning the strength of the action and other factors.
+- In T1 without an action, diagonal stripes oriented \ and / coexist, and there are also regions with shifted phase.
+- With actions referring to the relation table R (the relations of \) (H2, H6), under conditions where the action strength $\lambda$ (0 means no action) was 1 or more, the / orientation almost disappeared and the \ orientation became dominant. However, \ regions with shifted phase often remained, and the fraction of runs in which the phase was aligned over the whole crystal was 3 to 37% under most conditions (70% under one H6 condition).
+- When an absolute-coordinate pattern specified down to the phase (diagonal stripes oriented \) acted on attachment, under sufficiently strong conditions ($\lambda \ge 1$ or $\lambda \ge 2$ depending on the form of the action), the whole crystal followed a single \ phase in 97 to 100% of runs.
+- When horizontal stripes, which T1 does not create by itself, acted on attachment, the crystal became smaller and the horizontal stripes did not grow. When they acted on detachment, the assignment of particle species followed the horizontal stripes, but the crystal became dendritic and no continuous horizontal stripes were visible.
+- Control actions that do not depend on the pattern did not select an orientation.
+- How the orientation and phase of the pattern were selected, and the amount and shape of the crystal, changed independently.
 
 ## Simulation program and data
 
-The source code, run conditions, and analysis data of the crystal growth simulation used in this study are published in the `ITAT-crystallization` folder of this site's GitHub repository. The calculations described on this page are in `ITAT_crystallize_01` within that folder. The code is under the MIT License, and the data, figures, and documents are under CC BY 4.0.
+The source code, run conditions, and analysis data of the crystal growth simulation used in this study are published in the `ITAT-crystallization` folder of this site's GitHub repository. The calculations described in this section are in `ITAT_crystallize_01` within it. The code is under the MIT License, and the data, figures, and documents are under CC BY 4.0.
 
 [View on GitHub (ITAT-crystallization)](https://github.com/imesia-tresia/imesia-tresia.github.io/tree/main/ITAT-crystallization)
