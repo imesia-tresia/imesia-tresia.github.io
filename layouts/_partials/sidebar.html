@@ -104,7 +104,7 @@
           {{- end -}}
           {{- with $childPage -}}
             {{- if ne .Params.sidebar.exclude true -}}
-              {{- $childEntries = $childEntries | append (dict "title" $childTitle "link" .RelPermalink) -}}
+              {{- $childEntries = $childEntries | append (dict "title" $childTitle "link" .RelPermalink "item" .) -}}
             {{- end -}}
             {{- continue -}}
           {{- end -}}
@@ -189,9 +189,21 @@
                   {{- range $child := index $entry "children" -}}
                     {{- $link := index $child "link" -}}
                     {{- $active := eq (strings.TrimSuffix "/" $pageURL) (strings.TrimSuffix "/" $link) -}}
+                    {{- with index $child "item" -}}
+                      {{- /* Page-backed dropdown children keep their subtree, like top-level page entries. */ -}}
+                      {{- $shouldOpen := or (.Params.sidebar.open) (.IsAncestor $page) $active | default true }}
+                      <li class="{{ if $shouldOpen }}open{{ end }}">
+                        {{- template "sidebar-item-link" dict "context" . "active" $active "open" $shouldOpen "title" (index $child "title") "link" .RelPermalink -}}
+                        {{- if ne .Params.toc false -}}
+                          {{- template "sidebar-toc" dict "page" . -}}
+                        {{- end -}}
+                        {{- template "sidebar-tree" dict "context" . "page" $page "pageURL" $pageURL "level" (add $level 1) "toc" $toc -}}
+                      </li>
+                    {{- else -}}
                     <li class="hx:flex hx:flex-col">
                       {{- template "sidebar-item-link" dict "active" $active "open" false "title" (index $child "title") "link" $link -}}
                     </li>
+                    {{- end -}}
                   {{- end -}}
                 </ul>
               </div>

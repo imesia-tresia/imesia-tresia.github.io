@@ -17,6 +17,10 @@ FS is derived by the following procedure.
 
 "Derivation" here does not mean determining a unique natural law from a phenomenon. It means moving forward while narrowing down, comparing, and choosing among candidates. Also, settings added along the way are not free "settings"; they are required by the FS derived so far, and the choices themselves are constrained by that FS.
 
+### Distinguishing introduction from derivation
+
+Two kinds of things appear in this procedure. One is the definitions and axioms chosen from candidates and added, that is, what is **introduced**. The other is the consequences logically derived from them, that is, what is **derived**. What is introduced is the result of a choice, in the sense that choosing another candidate would make another world possible. What is derived is the result of the premises one has placed. In SCFSF, these two are written separately and not confused. Moreover, what is introduced is not free. Existing natural laws such as the conservation of energy may be adopted as constraints, or a system different from real laws may be considered; in either case, consistency is required with the starting phenomenon and its constraints, and with the FS derived so far.
+
 ## Example: Fi-Sci of the floating island
 
 Using the phenomenon placed in [Fiction World]({{< relref "/methodology/fiction-world" >}}), "an island is floating, and to people living on the ground it appears to stand still," we illustrate the procedure.

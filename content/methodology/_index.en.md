@@ -3,18 +3,43 @@ title: "Self-Consistent Fiction-Science-Fiction (SCFSF)"
 toc: false
 ---
 
-## Overview
+## What is SCFSF?
 
-This section explains **Self-Consistent Fiction-Science-Fiction** (**SCFSF**), the methodology proposed on this site for **deriving** worlds and stories **from the natural science of the fictional world**, rather than **setting them arbitrarily**. We expect SCFSF to work as a fiction world generator that increases the consistency and persuasiveness of a work as a whole. SCFSF derives science from fiction (Fi→Sci), brings that science back to the fiction (Sci→Fi), and repeats this single round trip, Fiction-Science-Fiction (Fi-Sci-Fi), until the whole becomes self-consistent. The three items below correspond to the stages of this round trip, and each is explained on its own page.
+This section explains **Self-Consistent Fiction-Science-Fiction** (**SCFSF**), the methodology proposed on this site. SCFSF is a methodology for **deriving** fictional worlds and their stories **from the natural science of the fictional world**, rather than **setting them arbitrarily**. We hope that, through this method, SCFSF will work as a fiction world generator that increases the consistency and persuasiveness of a work as a whole.
 
-## Fiction World
+SCFSF derives science from fiction (Fi→Sci), brings that science back to the fiction (Sci→Fi), and repeats this single round trip, **Fiction-Science-Fiction** (**Fi-Sci-Fi**), deepening the correspondence between the two and bringing the whole closer to a self-consistent system. Self-consistency is the direction this method aims for. How far self-consistency is examined or verified depends on the designer's purpose and on what is being treated; the method does not require every consequence to be fully verified. The origin of the name is explained in [Fiction-Science-Fiction]({{< relref "/methodology/fi-sci-fi" >}}).
 
-The fiction treated on this site is a concept that has the character of both SF and magical worlds, or can be applied to either. Its essence is not that fiction writers arbitrarily set what super-science or magic can be used, but that they construct the natural science inside the fiction, the laws and principles of what is possible, what is impossible, and why, so that the fictional world becomes derivable. We begin by looking at what kinds of fictional worlds can be considered.
+## The three stages of a round trip
 
-## Fiction-Science
+A round trip consists of the following three stages. Each is explained in detail on its own page.
 
-On this site, Fiction Science (FS) is the natural science specific to a world, derived from fictional phenomena and constraints. Unlike science as a mere setting, or explanations of SF physics or magic as extensions of real science, it describes as laws what is possible in that world, what is impossible, and why. How deeply FS is pursued depends on the subject. In the floating island example, for instance, we go as far as deriving the law of a metastable gravitational field and the conditions under which floating islands can exist. On the other hand, Imesia-Tresia Action Theory (ITAT), the main subject of this site, is an FS that goes as far as formulating the action of magic as a mathematical model and checking its predictions by numerical simulation. ITAT is not presented as an optimal or exact solution, but as one model case of FS.
+### Fiction: a fictional phenomenon and its constraints
 
-## Fiction-Science-Fiction
+What the author decides at the start is a phenomenon that occurs in that world but does not exist in reality (a **fictional phenomenon**), and the conditions that the phenomenon must satisfy (**constraints**). The natural laws and the shape of the world beyond them are not set one by one by the author; they are treated as things to be derived. How to choose a starting point is explained in [Fiction World]({{< relref "/methodology/fiction-world" >}}).
 
-The FS built in the steps above is placed as the natural law of that world, and the life, culture, society, technological development, conflicts, and so on of that world are considered. By referring to how natural science, history, and social structures came about in the real world as models, these can be derived and considered under certain constraints, rather than being set individually and freely by the author.
+### Science: considering the laws that make the phenomenon possible
+
+Next, we consider what laws are needed to make the fictional phenomenon possible. The natural science specific to that world, obtained in this way, is called **Fiction Science** (**FS**) on this site ([Fiction-Science]({{< relref "/methodology/fiction-science" >}})).
+
+Here, there is more than one way to relate to real science. Existing natural laws, such as the conservation of energy, may be adopted as constraints that also hold in that world; or a system different from real laws may be considered. As in ITAT, one may also keep the laws of real physics as far as possible and add only a fictional action.
+
+What matters at this stage is to distinguish **introduction** from **derivation**. The definitions and axioms placed as starting points of the consideration (what is introduced) are kept separate from the consequences logically derived from them (what is derived). This is because SCFSF is not a method of adding more and more settings, but a method of deriving a world from the premises one has placed. The theory pages of this site label each item with a stage, such as "definition," "axiom," "added definition or axiom," "hypothesis," "consequence," or "under consideration," in order to show, including this distinction, how firmly established each item is.
+
+How deeply FS is pursued depends on the subject. In the floating island example, for instance, we go as far as deriving the law of a metastable gravitational field and the conditions under which floating islands can exist. On the other hand, Imesia-Tresia Action Theory (ITAT), the main subject of this site, is an FS that goes as far as formulating the action of magic as a mathematical model and studying its behavior by numerical simulation. The results of a model calculation describe the properties of that model, and do not by themselves show that the theory is correct. Even so, it is highly meaningful to study what behavior arises from the assumptions one has placed, and whether contradictions arise within the formulated model. ITAT is not presented as an optimal or unique solution, but as one model case of FS.
+
+### Fiction: exploring the world from the derived laws
+
+Finally, the derived FS is placed as the natural law of that world, and we consider what happens in the world as a result. Life, culture, society, technological development, conflicts, and so on are not set individually and freely by the author; they are considered under the constraints of the derived laws. In doing so, how natural science, history, and societies came about in the real world can also be referred to as models for thinking.
+
+A theory can be deepened without end. But explaining everything by theory is not the goal. How much to treat by theory, and where to return to fiction, is judged by the designer in light of the purpose of the consideration, the specialized knowledge required, and how easy the discussion is to follow. Parts that could not be derived from the theory are supplemented, in a recognizable way, as fiction added in order to consider the world. It is important not to confuse derived results with added fiction ([Considerations on ITAT and the Return to Fiction]({{< relref "/itat-to-fiction" >}})).
+
+## Iteration: the derived world as the next starting point
+
+A single round trip does not produce a finished world. The world derived by Sci→Fi, and the fiction added along the way, are not merely additional settings; they become the starting point of the next consideration. They are taken as a new Fiction, and we proceed again to Science. Through this iteration, we deepen the correspondence between fiction and science and bring the world closer to a self-consistent system. This is the meaning of "Self-Consistent" in the name SCFSF.
+
+## SCFSF in practice on this site
+
+This site practices SCFSF in the following two forms.
+
+- **The series of considerations on ITAT**: starting from [The Starting Point: Magic Obedient to Physical Laws]({{< relref "/initial-fiction" >}}), the theory is built in [Theory]({{< relref "/theory" >}}), examined with models and simulations in [Applications]({{< relref "/applications" >}}), brought back to fiction in [Considerations on ITAT and the Return to Fiction]({{< relref "/itat-to-fiction" >}}), and the world beyond is explored in [Fictional Worlds Derived from the Theory]({{< relref "/derived-fiction" >}}).
+- **Various fictional phenomena**: independently of ITAT, we consider the natural science that makes fictional phenomena such as the floating island possible ([Various Fictional Phenomena]({{< relref "/phenomena" >}})).

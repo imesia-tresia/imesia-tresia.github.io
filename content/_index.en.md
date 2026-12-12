@@ -31,7 +31,7 @@ This does not reject worldbuilding, which builds up a world's settings and keeps
 
 We call this method **Self-Consistent Fiction-Science-Fiction** (**SCFSF**).
 
-We derive the natural science of a world from a fictional phenomenon (Fi→Sci), then return to the fiction and consider what that science brings to the original world (Sci→Fi). This single round trip is **Fiction-Science-Fiction** (**Fi-Sci-Fi**), and SCFSF repeats it until the whole becomes self-consistent. The fictional natural science derived in this way is called **Fiction Science** (**FS**).
+We derive the natural science of a world from a fictional phenomenon (Fi→Sci), then return to the fiction and consider what that science brings to the original world (Sci→Fi). This single round trip is **Fiction-Science-Fiction** (**Fi-Sci-Fi**), and SCFSF repeats this round trip, deepening the correspondence between fiction and science and bringing the whole closer to a self-consistent system. The fictional natural science derived in this way is called **Fiction Science** (**FS**).
 
 With the same method, loosening the conditions widens a world, and tightening them deepens it.
 
@@ -49,7 +49,7 @@ Magic that hardly breaks the laws of physics cannot move objects directly, creat
 
 Magic is an action that makes, among the transitions that already exist in Tresia, those corresponding to Imesia more likely to be chosen. ITAT calls this action **Imesia action**, expresses the correspondence between Imesia and Tresia mathematically, and formulates how the transition propensity is biased. It then builds the theory into a crystal-growth simulation to predict what happens in a world where magic is at work.
 
-As the theory is pursued, questions that were not considered at first arise from the theory itself. Magic easily biases outcomes in processes without reverse transitions, such as a growing crystal, where an outcome once decided stays fixed. A caster who repeats the same spell may improve and, at the same time, find their thinking settling into fixed patterns. These properties were not added by the author as settings; they emerged from the derived theory (some of them are still at the stage of hypotheses or ongoing consideration).
+As the theory is pursued, questions that were not considered at first arise from the theory itself. In processes without reverse transitions, such as a growing crystal, where an outcome once decided stays fixed, the lower bound on the thermodynamic cost of shifting the outcome may not apply as it does in processes that settle into equilibrium. In a model that places a particular rule of reaction, a caster who repeats the same spell may improve and, at the same time, find their thinking settling into fixed patterns. These properties were not added by the author as settings; they emerged from the derived theory (some of them are still at the stage of hypotheses or ongoing consideration).
 
 ## Structure of this site
 

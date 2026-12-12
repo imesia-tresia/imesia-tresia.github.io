@@ -31,18 +31,48 @@ pageRef = "/methodology"
 weight = 20
 
 [[languages.ja.menus.main]]
-name = "Fiction"
-pageRef = "/fiction"
+identifier = "itat"
+name = "ITAT"
 weight = 30
+
+[[languages.ja.menus.main]]
+name = "魔法の出発点"
+pageRef = "/initial-fiction"
+parent = "itat"
+weight = 1
 
 [[languages.ja.menus.main]]
 name = "Theory"
 pageRef = "/theory"
-weight = 40
+parent = "itat"
+weight = 2
 
 [[languages.ja.menus.main]]
 name = "Applications"
 pageRef = "/applications"
+parent = "itat"
+weight = 3
+
+[[languages.ja.menus.main]]
+name = "フィクションへの回帰"
+pageRef = "/itat-to-fiction"
+parent = "itat"
+weight = 4
+
+[[languages.ja.menus.main]]
+name = "導かれる架空世界"
+pageRef = "/derived-fiction"
+parent = "itat"
+weight = 5
+
+[[languages.ja.menus.main]]
+name = "様々な架空現象"
+pageRef = "/phenomena"
+weight = 40
+
+[[languages.ja.menus.main]]
+name = "立ち位置と比較"
+pageRef = "/position"
 weight = 50
 
 [[languages.ja.menus.main]]
@@ -66,18 +96,48 @@ pageRef = "/methodology"
 weight = 20
 
 [[languages.en.menus.main]]
-name = "Fiction"
-pageRef = "/fiction"
+identifier = "itat"
+name = "ITAT"
 weight = 30
+
+[[languages.en.menus.main]]
+name = "Initial Fiction"
+pageRef = "/initial-fiction"
+parent = "itat"
+weight = 1
 
 [[languages.en.menus.main]]
 name = "Theory"
 pageRef = "/theory"
-weight = 40
+parent = "itat"
+weight = 2
 
 [[languages.en.menus.main]]
 name = "Applications"
 pageRef = "/applications"
+parent = "itat"
+weight = 3
+
+[[languages.en.menus.main]]
+name = "Return to Fiction"
+pageRef = "/itat-to-fiction"
+parent = "itat"
+weight = 4
+
+[[languages.en.menus.main]]
+name = "Derived Worlds"
+pageRef = "/derived-fiction"
+parent = "itat"
+weight = 5
+
+[[languages.en.menus.main]]
+name = "Fictional Phenomena"
+pageRef = "/phenomena"
+weight = 40
+
+[[languages.en.menus.main]]
+name = "Position"
+pageRef = "/position"
 weight = 50
 
 [[languages.en.menus.main]]

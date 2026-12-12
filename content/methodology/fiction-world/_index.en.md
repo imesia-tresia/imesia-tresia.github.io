@@ -26,6 +26,6 @@ Because there are few conditions, much room for choice remains, both in the natu
 
 ### Deepening: magic obedient to physical laws
 
-Conversely, this direction imposes strong constraints and deliberately narrows the room for choice. As the fictional phenomenon, we place "magic that can make what one wishes happen," and impose on it the strong constraints "break the laws of real physics as little as possible" and "the magic itself does not create or supply energy or matter." The formal definition of this magic is given in [Theory]({{< relref "/theory" >}}).
+Conversely, this direction imposes strong constraints and deliberately narrows the room for choice. As the fictional phenomenon, we place "magic that can make what one wishes happen," and impose on it the strong constraints "break the laws of real physics as little as possible" and "the magic itself does not create or supply energy or matter." How this magic appears as a phenomenon is explained in [The Starting Point: Magic Obedient to Physical Laws]({{< relref "/initial-fiction" >}}), and its definition as a theory in [Theory]({{< relref "/theory" >}}).
 
 Because the conditions are strict, what magic can do is limited to making particular outcomes more likely among the several outcomes that are physically possible to begin with. This example tests whether a single world, with its conditions narrowed, can be explored down to the level where it is described by equations and predicted by calculation. The theory derived from it is Imesia-Tresia Action Theory (ITAT), the main subject of this site.

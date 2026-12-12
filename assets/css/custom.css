@@ -26,3 +26,7 @@
   border-bottom: 3px solid currentColor;
   margin-bottom: 2rem;
 }
+/* Homepage: space between the centered title and the opening question */
+main > h1.hx\:text-center + .content > p:first-child {
+  margin-top: 3rem;
+}

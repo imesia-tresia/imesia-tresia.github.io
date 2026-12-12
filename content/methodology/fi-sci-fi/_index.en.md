@@ -7,7 +7,7 @@ weight: 3
 
 **Fiction-Science-Fiction** (**Fi-Sci-Fi**) is a single round trip: thinking about science from fiction (Fi→Sci), and then returning to the fiction to consider what effect the resulting science has on the original fiction (Sci→Fi).
 
-The methodology of this site, **Self-Consistent Fiction-Science-Fiction** (**SCFSF**), takes the fiction obtained by Sci→Fi as a new starting point and repeats Fi-Sci-Fi until the whole becomes self-consistent. The name comes from the self-consistent field (SCF) calculation used in first-principles calculations and elsewhere. It is, however, named for a similarity in the way of thinking, and does not guarantee mathematical convergence.
+The methodology of this site, **Self-Consistent Fiction-Science-Fiction** (**SCFSF**), takes the fiction obtained by Sci→Fi as a new starting point and makes the Fi-Sci-Fi round trip again; through this repetition it deepens the correspondence between fiction and science and brings the whole closer to a self-consistent system. The name is inspired by the idea, in the self-consistent field (SCF) calculation used in first-principles calculations and elsewhere, of approaching a self-consistent state through iteration. SCFSF does not, however, apply the numerical methods of SCF; it borrows the name and the idea as a way of thinking that deepens the correspondence between fiction and science by going back and forth between them. How far self-consistency is examined or verified depends on the designer's purpose and on what is being treated. SCFSF is a way of thinking that values self-consistency, but it does not require every consequence to be fully verified for consistency.
 
 This page explains Sci→Fi, the second half of the round trip, and examples of SCFSF, which repeats it.
 
@@ -16,6 +16,12 @@ This page explains Sci→Fi, the second half of the round trip, and examples of 
 The FS derived by Fi-Sci is placed again as the natural law of that world, and we consider what happens in the world from there. At this point, the author retains freedom in choosing the parameters that are not yet decided. However, once chosen, what phenomena occur and how life, society, and technology are affected are constrained by the derived laws and parameters.
 
 In other words, the freedom of fiction remains not as "being able to set anything freely," but as "choosing which conditions to adopt among the derived natural laws, and what kind of world to build from them."
+
+### Where to return to fiction
+
+FS can be made more detailed without end. But explaining everything by theory is not the goal. The more detailed it becomes, the more complex the discussion grows, and some parts come to require knowledge that cannot be handled inside the theory (for example, knowledge of biology). How much to treat by theory, and where to return to fiction, is judged in light of the purpose of the consideration, the specialized knowledge required, and how easy the discussion is to follow.
+
+When we return to fiction, parts that cannot be derived from the theory are supplemented as fiction added in order to consider the world. However, added fiction is not to be confused with results derived from the theory. Considering what the added fiction requires of the theory, and what it constrains, becomes the starting point of the next round trip. This process in ITAT is explained in [Considerations on ITAT and the Return to Fiction]({{< relref "/itat-to-fiction" >}}).
 
 ## Example: four worlds branching from the floating island
 
@@ -39,8 +45,8 @@ These are not world settings lined up at will, but different consequences predic
 
 The repetition of SCFSF also occurs within a single theory. In Imesia-Tresia Action Theory (ITAT), once the basic action was defined, new questions that could not be answered by the definitions alone were required by the theory itself. For each question, we listed candidates, chose one, added it, and derived the following properties.
 
-- **Direction of transitions**: To the question of whether the degree of correspondence distinguishes the direction of a transition, we chose and added the definition that it refers to the destination of the transition. From this follows the character that magic easily biases outcomes in processes without reverse transitions, such as crystal growth. For processes that settle into equilibrium, applying information thermodynamics suggests that changing the outcome would require a cost. This cost, however, is still under consideration.
-- **Effects on the caster**: To the question of what the action brings to the caster's side, we added the axiom of reaction and placed the hypothesis that Imesia is implemented in the brain. From these, it is predicted that "skill development" and "entrenchment of thinking" emerge from one and the same rule.
+- **Direction of transitions**: To the question of whether the degree of correspondence distinguishes the direction of a transition, we chose and added the definition that it refers to the destination of the transition. From this follows the character that an action from an Imesia with a destination becomes an asymmetric action, working with different weights depending on the direction of the transition. For processes that settle into equilibrium, applying information thermodynamics suggests that changing the outcome would require a cost. In processes without reverse transitions, such as crystal growth, the lower bound on that cost may not apply as it is. This discussion of the cost and of processes without reverse transitions, however, is still under consideration.
+- **Effects on the caster**: To the question of what the action brings to the caster's side, we added the axiom of reaction and placed the hypothesis that Imesia is implemented in the brain. Further, when a concrete rule of reaction is placed as one model, it is predicted under that model that "skill development" and "entrenchment of thinking" emerge from the same rule.
 
 These properties were not set from the beginning, such as "using magic makes one's thinking rigid." The theory requires a question, one answer is chosen and added, and a consequence follows. This cycle itself is the practice of SCFSF. The content of each item, and the stage of each definition, are explained in [Extensions of the Action]({{< relref "/theory/extensions" >}}).
 
