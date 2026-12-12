@@ -6,9 +6,11 @@ Official Website: https://imesia-tresia.org
 
 ## Overview
 
-Imesia–Tresia is an ongoing research project exploring fictional worlds through Fiction Science: investigating the science that makes imagined phenomena possible from within the worlds themselves.
+Imesia–Tresia is an ongoing research project exploring fictional worlds through Fiction Science: investigating the principles and structures that make imagined phenomena possible, and deriving the worlds that follow from them.
 
-Rather than explaining fictional phenomena solely through the laws of modern science, this project takes a different approach. It begins with phenomena and conditions established within an imagined world, then investigates and derives the scientific principles that could make them possible.
+Rather than merely explaining fictional phenomena through the laws of modern science, this project begins with phenomena and initial conditions established within an imagined world. It then investigates the scientific principles underlying them and explores what kind of world emerges when those conditions are examined and developed further.
+
+The aim is not to add new settings arbitrarily, but to discover the possibilities and structures that follow from the initial conditions themselves. This process may reveal aspects of the world that were not anticipated at the outset. Ideally, the result is a relatively coherent and self-sustaining world, whose structure has been progressively derived rather than simply invented.
 
 The project is based on two central concepts:
 
@@ -71,9 +73,11 @@ https://imesia-tresia.org
 
 ## 概要
 
-Imesia–Tresiaは、フィクションサイエンスを通じて架空世界を探究する研究プロジェクトです。想像上の世界の内側に立ち、その世界で生じる現象を可能にしている科学の仕組みを調査・導出することを目指しています。
+Imesia–Tresiaは、フィクションサイエンスを通じて架空世界を探究する研究プロジェクトです。想像上の世界の内側に立ち、その世界で生じる現象を可能にしている原理や構造を調査し、そこから広がる世界を導き出すことを目指しています。
 
-現代科学の法則だけを用いて架空現象を説明するのではなく、架空世界の中で成立している現象や条件を出発点として、それらを可能にする科学的原理を探究します。
+現代科学の法則だけを用いて架空現象を説明するのではなく、架空世界の中で成立している現象や初期条件を出発点として、それらを可能にする科学的原理を探究します。そして、その条件をさらに深く掘り下げていくことで、どのような世界が広がっていくのかを考察します。
+
+目指すのは、設定を恣意的に付け加えて世界を構築することではなく、初期条件そのものから導かれる可能性や構造を発掘することです。その過程では、当初は予想していなかった世界の側面が見いだされることもあります。最終的には、設定を単に積み重ねたものではなく、導出の積み重ねによって比較的高い整合性と自立性を備えた世界が立ち現れることを期待しています。
 
 本プロジェクトは、次の二つの概念を中心としています。
 
@@ -84,9 +88,11 @@ Imesia–Tresiaは、フィクションサイエンスを通じて架空世界�
 
 ### 自己無撞着フィクション・サイエンス・フィクション（SCFSF）
 
-SCFSFは、架空現象から出発して、それを可能にする科学を導き出し、さらに得られた科学的理解を用いて、架空世界における新たな可能性や帰結を導き出す思考方法です。
+SCFSFは、架空現象や初期条件から出発し、それらを可能にする科学を導き出すとともに、得られた科学的理解を用いて、架空世界における新たな可能性や帰結を導き出す思考方法です。
 
-フィクションとサイエンスの往復を繰り返すことで、両者の対応関係を深め、自己整合的な体系へと近づけていきます。
+この過程では、初期条件をさらに深く掘り下げ、そこからどのような現象、構造、関係性が導かれるのかを探究します。そこで見いだされるものは、必ずしも当初から想定されていたものではありません。むしろ、導出を積み重ねることで、当初は予想していなかった世界の姿が発掘されることもあります。
+
+フィクションとサイエンスの往復を繰り返すことで、両者の対応関係を深め、初期条件から導かれる比較的整合性と自立性を備えた世界へと近づけていきます。
 
 この過程は、既存の科学的知識を用いて架空現象を説明することに限定されません。現代科学とは異なる原理や、現代科学を拡張・置換する架空の科学的原理についても探究します。
 
