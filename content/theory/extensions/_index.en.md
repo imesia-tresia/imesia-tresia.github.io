@@ -7,7 +7,7 @@ weight: 7
 
 The basic action defined in [Imesia Action]({{< relref "/theory/imesia-action" >}}) requires questions that cannot be answered by the definitions alone. This page treats two of them: "the direction of transitions" and "the reaction on the caster."
 
-What is described here is not established theory in the same sense as the basic action. It is one more round of the SCFSF procedure inside ITAT: listing candidates in response to a question, choosing and adding one, and deriving consequences from it. For this reason, each item states its stage (added definition or axiom, concrete model, hypothesis, consequence, under consideration, open problem). For each consequence, we note the definitions, assumptions, or model under which it was derived.
+What is described here is not established theory in the same sense as the basic action. It is one more round of the SCFSF procedure inside ITAT: listing candidates in response to a question, choosing and adding one, and deriving consequences from it. For this reason, each item states its stage (added definition or axiom, concrete model, hypothesis, consequence, open problem). For each consequence, we note the definitions, assumptions, or model under which it was derived.
 
 ## Direction of transitions
 
@@ -47,21 +47,14 @@ If a different form of the action were placed, this conclusion could also change
 
 From this distinction, the following can be said.
 
-- **Processes without reverse transitions** (processes in which reverse transitions hardly occur, such as crystal growth, precipitation, and morphogenesis): which transition occurs first is fixed directly as the outcome. So as long as Imesia pushes particular Tresia edges, the outcome bears traces of the action, whether the action is symmetric or asymmetric. The driving force that advances the process is on the system's side from the start, and the lower bound on the thermodynamic cost that is needed to shift the equilibrium in processes with reverse transitions ("The cost of magic" below) does not apply as it is. The bias in the outcome may therefore not be limited by that lower bound on the thermodynamic cost (under consideration). This does not, however, mean that the action itself becomes stronger, or that any outcome can be achieved, nor that the Imesia action is free of cost.
-- **Processes with reverse transitions** (processes that settle into equilibrium by repeatedly going back and forth): an asymmetric action shifts the equilibrium distribution (consequence: under the same premises as "Effect on equilibrium" above). On the other hand, in a system without external driving or energy supply, keeping a state shifted from equilibrium is thought to be subject to thermodynamic constraints (under consideration). However, in systems with exchange of heat or matter, a non-equilibrium state can be maintained without doing work from outside, and some states, such as metastable states, persist for a long time. The form of this constraint changes depending on what kind of system is assumed.
+- **Processes without reverse transitions** (processes in which reverse transitions hardly occur, such as crystal growth, precipitation, and morphogenesis): which transition occurs first is fixed directly as the outcome. So as long as Imesia pushes particular Tresia edges, the outcome bears traces of the action, whether the action is symmetric or asymmetric.
+- **Processes with reverse transitions** (processes that settle into equilibrium by repeatedly going back and forth): an asymmetric action shifts the equilibrium distribution (consequence: under the same premises as "Effect on equilibrium" above).
 
-### The cost of magic (under consideration)
+### On the energy balance
 
-> [!NOTE]
-> The following is under consideration. That using magic always involves a cost has not been established as a consequence of ITAT.
+ITAT is not a theory that makes physically impossible transitions possible. What the Imesia action changes is the likelihood of transitions that are contained in Tresia and can occur probabilistically. A state that cannot occur physically is not contained in Tresia, so an Imesia action toward it does not work in the first place.
 
-For the case of shifting the equilibrium in a process with reverse transitions, applying the theory of manipulating systems using information (information thermodynamics) suggests that keeping a system whose equilibrium distribution is $\pi$ at another distribution $p$ requires a cost corresponding to at least the following free energy difference.
-
-$$\Delta F = kT\,D(p\|\pi)$$
-
-$D(p\|\pi)$ is the relative entropy, which expresses the divergence between two distributions. If this estimate is correct, phenomena that shift the equilibrium by a larger amount effectively stop occurring.
-
-**Open problem**: What thermodynamic balance accompanies the Imesia action itself (the mechanism that refers to the local state and changes the weights of transitions)? If a cost arises, by what mechanism does it arise, and who pays it, and where? Also, when discussing the constraint on maintaining a state shifted from equilibrium, should we assume an isolated system, allow exchange of heat or matter, or include metastable states? These are not yet decided.
+What energy balance accompanies this action is not derived from the expressions written in bra-ket notation in [Formalization]({{< relref "/theory/formalization" >}}). For this reason, the energy balance and any cost associated with the action are not, at present, included in what the theory considers. This does not claim that no cost exists, nor that the action is free of cost.
 
 ## Reaction on the caster
 
@@ -100,4 +93,4 @@ From the concrete rule and the hypotheses above, the following two are predicted
 
 Skill development and entrenchment are not strengths and weaknesses set separately; they are derived from the same rule. Entrenchment, however, adds the assumption of normalization.
 
-**Open problem**: What other rules of reaction are possible besides the one above. How to define the step of renormalizing after the weights are strengthened. Whether the reaction can sometimes weaken Imesia edges, whether unused Imesia edges recover over time, and how $\eta$ differs among casters. The relation between who pays the cost and the reaction is also an open problem that must be derived separately.
+**Open problem**: What other rules of reaction are possible besides the one above. How to define the step of renormalizing after the weights are strengthened. Whether the reaction can sometimes weaken Imesia edges, whether unused Imesia edges recover over time, and how $\eta$ differs among casters.

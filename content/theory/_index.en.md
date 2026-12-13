@@ -59,7 +59,7 @@ ITAT is still under construction. Each page indicates the stage of its content u
 | Concrete model | A definition or axiom made concrete as a particular mathematical rule. Other rules could also be placed | The concrete rule of reaction (each time a Tresia edge is chosen, the weight of the corresponding Imesia is strengthened) |
 | Hypothesis | An assumption placed to derive consequences | Implementation of Imesia in the brain |
 | Consequence | Derived from definitions, axioms, hypotheses, and concrete models, noting the premises under which it was derived | Symmetric and asymmetric actions (under the definition that the degree of correspondence refers to the destination of a transition); the effect on equilibrium (under that definition and the assumed form of the action); skill development and entrenchment (under the concrete rule of reaction) |
-| Under consideration | Examined by applying existing science, but not yet established as a consequence of the theory | The lower bound of the cost estimated from information thermodynamics; the thermodynamic constraint on keeping a state shifted from equilibrium in a system without external driving; the possibility that, in processes without reverse transitions, the bias in the outcome is not limited by that lower bound |
-| Open problem | Not yet decided | The mechanism of the cost and who pays it; the concrete form of the reaction |
+| Under consideration | Examined by applying existing science, but not yet established as a consequence of the theory | None at present |
+| Open problem | Not yet decided | The concrete form of the reaction |
 
 The symbols and notation used in [Formalization]({{< relref "/theory/formalization" >}}) are also still being organized.

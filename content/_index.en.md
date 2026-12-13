@@ -49,7 +49,7 @@ Magic that hardly breaks the laws of physics cannot move objects directly, creat
 
 Magic is an action that makes, among the transitions that already exist in Tresia, those corresponding to Imesia more likely to be chosen. ITAT calls this action **Imesia action**, expresses the correspondence between Imesia and Tresia mathematically, and formulates how the transition propensity is biased. It then builds the theory into a crystal-growth simulation to predict what happens in a world where magic is at work.
 
-As the theory is pursued, questions that were not considered at first arise from the theory itself. In processes without reverse transitions, such as a growing crystal, where an outcome once decided stays fixed, the lower bound on the thermodynamic cost of shifting the outcome may not apply as it does in processes that settle into equilibrium. In a model that places a particular rule of reaction, a caster who repeats the same spell may improve and, at the same time, find their thinking settling into fixed patterns. These properties were not added by the author as settings; they emerged from the derived theory (some of them are still at the stage of hypotheses or ongoing consideration).
+As the theory is pursued, questions that were not considered at first arise from the theory itself. For example, in a model that places a particular rule of reaction, a caster who repeats the same spell may improve and, at the same time, find their thinking settling into fixed patterns. This property was not added by the author as a setting; it emerged from the derived theory (though it is a consequence that holds under a particular rule of reaction).
 
 ## Structure of this site
 
