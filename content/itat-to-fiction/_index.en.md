@@ -53,6 +53,46 @@ Once feedback to the brain is placed, it in turn returns questions to the side o
 
 What matters in this example is not to treat "there is a reaction" and "the brain receives the reaction" as claims of the same certainty. The former is an axiom added to ITAT; the latter is fiction interpreted and adopted in order to consider the world from there. Between them lie two choices: the interpretation that "the reaction may return to the brain," and the adoption of "a world in which feedback to the brain actually occurs." Keeping this distinction prevents us both from overclaiming that ITAT explains even the neural mechanisms of living things, and from closing off room to consider a world in which living things make use of magic.
 
+## Example: does the Imesia action require a cost?
+
+In direct interpretation, it matters not only to read what the derived theory means, but also, when referring to the knowledge of modern science, to judge how far that knowledge may be incorporated into the theory of the fictional world. The second example shows such a situation.
+
+### Applying modern thermodynamics
+
+Suppose that an intended outcome is drawn in by the Imesia action. What, then, becomes of the energy balance? Modern thermodynamics offers clues for thinking about this.
+
+For example, in a process that settles into equilibrium by repeatedly going back and forth, an asymmetric action can shift the equilibrium distribution (a consequence in [Extensions of the Action]({{< relref "/theory/extensions" >}})). In the theory of manipulating systems using information (information thermodynamics), for a system in a distribution $p$ that deviates from the equilibrium distribution $\pi$, the nonequilibrium free energy corresponding to its difference from the equilibrium state is expressed as follows.
+
+$$\Delta F = kT\,D(p\|\pi)$$
+
+$D(p\|\pi)$ is the relative entropy, which expresses the divergence between two distributions. This value becomes larger the farther the distribution is from the equilibrium distribution. When such a distribution is realized and maintained by control from outside, the work and dissipation that depend on the method of control and other factors become an issue.
+
+### Stopping to ask: was this derived from ITAT?
+
+Here, however, let us stop and think. Was this discussion of the energy balance derived from ITAT?
+
+What the expressions of ITAT represent is the correspondence between Imesia and Tresia, and the resulting change in how likely transitions are to be chosen. The exchange of energy that accompanies the action appears nowhere in the expressions written in bra-ket notation in [Formalization]({{< relref "/theory/formalization" >}}). The discussion above was not derived from within ITAT; it applies modern thermodynamics from outside.
+
+### What happened in the simulation
+
+Let us also consider the very picture of "forcibly drawing in an intended outcome." In [Results of the Imesia Action]({{< relref "/applications/simulations/itat-action" >}}), we tried to make the crystal form a horizontal-stripe pattern, which does not form under conditions without the action, by means of the Imesia action. When the action was applied to the attachment probability, the stronger the action, the smaller the crystal became, and it did not take on the horizontal-stripe pattern. When the action was applied to the detachment probability, the assignment of particles followed the horizontal stripes, but the crystal took a branched shape, and it could not be said that a horizontal-stripe crystal had formed. In addition, in a calculation that recorded data without acting on detachment, it was observed that even when arrangements matching the horizontal stripes formed temporarily, they tended to dissolve and return under the interactions of this model.
+
+Of course, these are results for one model under particular conditions. These results alone do not guarantee that the theory is correct, nor how it behaves under every condition.
+
+### Interpretation: magic that forcibly draws in outcomes is not the magic of ITAT
+
+These results can be interpreted in line with the premises of ITAT. The Imesia action of ITAT changes how likely the transitions contained in Tresia are; it does not newly create transitions that are not contained in Tresia. Therefore, if the transitions leading to the intended horizontal-stripe crystal are not contained in Tresia, that crystal cannot be realized by the Imesia action. This simulation serves as a clue for thinking about this constraint, as an example in which the modulation of probability by the given action alone could not stably form the intended crystal. These results do not, however, allow us to judge that the intended transitions were not contained in Tresia. It is also possible that the transitions existed but were not chosen sufficiently under the interactions and the settings of the action in this model.
+
+A situation in which an outcome not contained in Tresia, that is, an outcome that the physical laws of that world do not allow, is forcibly realized by the Imesia action and then maintained is not envisaged, at least within the current framework of the theory. The picture of magic in which one "pays a cost for what was forcibly drawn in" is not, in the first place, the picture of the magic that ITAT describes.
+
+This does not, however, settle every question about the cost. As considered in Extensions of the Action, in a process that settles into equilibrium by repeatedly going back and forth, an asymmetric action can shift the equilibrium distribution. This is a consequence obtained from the consideration of ITAT: the allocation among states that can occur within Tresia changes. Whether there are thermodynamic constraints on keeping that shifted distribution, on the other hand, is a separate question. Because ITAT has no material within its expressions with which to answer this question, we have decided not to include the energy balance among the subjects the theory considers at present ([Extensions of the Action]({{< relref "/theory/extensions" >}})). This does not claim that no cost exists, nor that the action is free of cost.
+
+### Referring is not the same as incorporating
+
+Considering the cost from the standpoint of modern thermodynamics is itself possible. To treat it as a consequence of ITAT, however, the exchange of energy that accompanies the action would have to be introduced into the theory anew. Referring to real science and incorporating the laws of the referenced science into the fictional theory are different things. Extending the interpretation in light of real knowledge is the role of the next chapter, but even then, the knowledge consulted does not by itself become a consequence of the theory.
+
+What matters in this discussion is that what is correct in light of modern science and what is valid as the Fiction Science of that fictional world must be considered separately.
+
 ## The world is not determined uniquely
 
 When a world is derived from a theory, parts that the theory has not yet decided remain. For example, does the reaction return to the caster, appear in another part of the body, or extend to the surrounding environment? Depending on how such undecided parts are placed, not only the limits of magic but also the evolution of living things, culture, and technology may change.
