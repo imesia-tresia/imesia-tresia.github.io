@@ -158,3 +158,6 @@ enable = true
 [markup.goldmark.extensions.passthrough.delimiters]
 block = [['\[', '\]'], ['$$', '$$']]
 inline = [['\(', '\)'], ['$', '$']]
+
+[services.googleAnalytics]
+ID = "G-HZL1BZ6CQQ"
