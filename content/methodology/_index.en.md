@@ -5,6 +5,8 @@ toc: false
 
 ## What is SCFSF?
 
+**"SCFSF is a methodology for encountering a world that even the author does not yet know, by exploring a fictional world scientifically."**
+
 This section explains **Self-Consistent Fiction-Science-Fiction** (**SCFSF**), the methodology proposed on this site. SCFSF is a methodology for **deriving** fictional worlds and their stories **from the natural science of the fictional world**, rather than **setting them arbitrarily**. We hope that, through this method, SCFSF will work as a fiction world generator that increases the consistency and persuasiveness of a work as a whole.
 
 SCFSF derives science from fiction (Fi→Sci), brings that science back to the fiction (Sci→Fi), and repeats this single round trip, **Fiction-Science-Fiction** (**Fi-Sci-Fi**), deepening the correspondence between the two and bringing the whole closer to a self-consistent system. Self-consistency is the direction this method aims for. How far self-consistency is examined or verified depends on the designer's purpose and on what is being treated; the method does not require every consequence to be fully verified. The origin of the name is explained in [Fiction-Science-Fiction]({{< relref "/methodology/fi-sci-fi" >}}).

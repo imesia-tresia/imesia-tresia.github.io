@@ -4,6 +4,8 @@ title: "Imesia-Tresia Action Theory"
 
 **How would you create a fictional world?**
 
+**Wouldn't you like to encounter a world that even you do not yet know?**
+
 Suppose there were a world where magic really exists. Strange, reproducible phenomena happen right in front of people. Would the people of that world simply use it as a convenient power? Or would they observe it, record it, reproduce it, and try to use it better? If they studied magic in earnest, a science of that world's own would surely emerge.
 
 This site starts from that question.
