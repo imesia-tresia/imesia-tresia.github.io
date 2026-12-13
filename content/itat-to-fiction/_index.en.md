@@ -143,8 +143,6 @@ Reviewing a premise, however, is not the same as rewriting, for convenience, the
 
 The premises placed at first are not necessarily something that must be kept to the end. Inquiry through SCFSF not only digs deeply into the phenomena and conditions placed at the starting point, but also, in the process, questions the starting point itself, and sometimes even overturns it. I think that seeing a world beyond what was first envisaged come into view in this way is the most interesting part of thinking about fictional worlds through the methodology of SCFSF.
 
-**"SCFSF is a methodology for encountering a world that even the author does not yet know, by exploring a fictional world scientifically."**
-
 ## The world is not determined uniquely
 
 When a world is derived from a theory, parts that the theory has not yet decided remain. For example, does the reaction return to the caster, appear in another part of the body, or extend to the surrounding environment? Depending on how such undecided parts are placed, not only the limits of magic but also the evolution of living things, culture, and technology may change.
