@@ -10,6 +10,8 @@ The theory could be deepened further from here. By making the equations more det
 
 So here we return to fiction once, and consider what fiction is reasonable in that world, as derived from the discussion so far.
 
+What can happen here, however, is not only deriving new settings from the theory. As a result of deepening the consideration, it may become necessary to review the fictional phenomenon placed at the starting point, or the very premises on which that phenomenon holds. Such changes, too, are part of the inquiry through SCFSF. This is discussed in detail later, in "Even the starting point itself can be overturned."
+
 ## How much to treat by theory, and where to supplement with fiction
 
 In SCFSF, both deepening the theory and returning to fiction are necessary work. Explaining everything by theory is not the goal. How much to treat by theory, and from where to supplement with fiction, is judged in light of the purpose of the consideration, the specialized knowledge required, and how easy the discussion is to follow.
@@ -131,7 +133,7 @@ Two different judgments are involved here. One is a theoretical judgment: what i
 
 Which path to take is up to the discretion of the person who has been practicing SCFSF, and I believe there is no correct answer to this. How deep to take the theory, and at which stage to finish it as one fictional world: that choice, too, is part of the methodology of SCFSF.
 
-### Even the starting point itself can be overturned
+## Even the starting point itself can be overturned
 
 **In SCFSF, even the fictional phenomenon assumed at first, and the conditions given to that phenomenon, can change as a result of the inquiry.**
 
@@ -140,6 +142,12 @@ For example, at the starting point of ITAT, the [definition of magic]({{< relref
 And what is reviewed is not necessarily limited to theoretical definitions. The fictional phenomenon placed as the starting point of the inquiry, and the conditions given to that phenomenon, can also be questioned anew. By replacing the phenomenon one first wanted to realize with another, or by changing a condition that was at first taken for granted, the inquiry may develop into an entirely different Fiction Science.
 
 Reviewing a premise, however, is not the same as rewriting, for convenience, the results derived from that same premise. If the premise is changed, what follows is a separate inquiry standing on a new starting point. While keeping a record of what was derived from the original premise, we explore anew what world is derived when the premise is changed. It is because of this distinction that the freedom to overturn even the premises and the SCFSF approach of valuing derivation can coexist.
+
+Furthermore, such changes in premises need not be dismissed as mere failures of theory building or as a lack of initial conditions. If we accept the new form of science that has changed through consideration and discussion, it may become possible to interpret it as the history of science in that world. This properly belongs to the next chapter, but since the possibility that the premises are overturned has emerged in this line of thought, we record it here.
+
+For example, suppose that in a certain fictional world, it was believed that, for phenomena with a certain probabilistic spread, the Imesia action could draw in a desired outcome without consuming energy. As science develops, however, and the motion of molecules and the conservation of energy come to be discussed in detail, the need may arise to explain that phenomenon anew. Then a scientist conducts an experiment using a model of molecular crystals and obtains a result that overturns the common understanding until then. On closer examination, it becomes clear that the Imesia action had in fact been accompanied by an exchange of energy all along. Such a development could be treated as a turning point in the history of science and connected to a story.
+
+Here, two cases should be distinguished. In one, the exchange of energy existed in that world from the beginning, but was overlooked by the theories and experiments of the time. This can be depicted as a discovery or a theoretical shift in the history of science, in which the understanding of that world's scientists changed. In the other, the author, as a result of the inquiry, changes the premises of the world itself and adopts a different system of science. This is an inquiry from a new starting point in SCFSF. The former is the history through which the science of that world has developed; the latter is a rebuilding of what kind of world, with what kind of science, holds. A combination is also possible: a change of premises made on the author's side can be depicted, on the side of the world, as a history of science like the former.
 
 The premises placed at first are not necessarily something that must be kept to the end. Inquiry through SCFSF not only digs deeply into the phenomena and conditions placed at the starting point, but also, in the process, questions the starting point itself, and sometimes even overturns it. I think that seeing a world beyond what was first envisaged come into view in this way is the most interesting part of thinking about fictional worlds through the methodology of SCFSF.
 
