@@ -66,6 +66,11 @@ parent = "itat"
 weight = 5
 
 [[languages.ja.menus.main]]
+name = "ITATクイズ"
+pageRef = "/quiz"
+weight = 35
+
+[[languages.ja.menus.main]]
 name = "様々な架空現象"
 pageRef = "/phenomena"
 weight = 40

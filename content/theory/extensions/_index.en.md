@@ -38,7 +38,7 @@ Under (b), the Imesia action splits into the following two kinds.
 
 In [Imesia Action]({{< relref "/theory/imesia-action" >}}), the form in which the action works as a multiplication of the rate constants of transitions is placed as an assumption. Under this form, the following follows from the condition of detailed balance in statistical mechanics.
 
-- **Symmetric action**: the ratio of the forward and reverse weights does not change, so the change becomes faster, but the distribution it finally settles into does not change. It works the same way as a catalyst.
+- **Symmetric action**: the forward and reverse rate constants change by the same factor, so their ratio does not change and the distribution it finally settles into does not change. The speed of approach to equilibrium does change, however: it becomes faster if the factor is greater than 1 (the same way a catalyst works) and slower if the factor is less than 1.
 - **Asymmetric action**: the ratio of the forward and reverse weights changes, so the distribution it settles into itself changes. This effect can sometimes be expressed as adding a virtual potential (**Imesia potential**) to the energy landscape of the system.
 
 If a different form of the action were placed, this conclusion could also change.
