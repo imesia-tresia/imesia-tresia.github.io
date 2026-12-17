@@ -9,7 +9,7 @@ The **Imesia action** (象造作用) is the action that ITAT describes. As defin
 
 ## Modulation of probability
 
-Let $\kappa_i$ be the ease of transition (transition rate constant) that Tresia edge $i$ intrinsically has by physical laws. $\kappa_i$ is a property attached to the Tresia edge, determined by ordinary physical laws such as the activation barrier and temperature (see [Tresia]({{< relref "/theory/tresia" >}})). On the other hand, let the correction derived from the degree of correspondence $R_i$ with Imesia be the **action factor** $\Phi_i$, and define the effective ease of transition under the Imesia action as
+Let $\kappa_i$ be the ease of transition (transition rate constant) that Tresia edge $i$ intrinsically has by physical laws. $\kappa_i$ is a property attached to the Tresia edge, determined by ordinary physical laws such as the activation barrier and temperature (see [Tresia]({{< relref "/theory/tresia" >}})). On the other hand, let the correction derived from the degree of correspondence $R_{\mathrm{e}}^{i}$ with Imesia be the **action factor** $\Phi_i$, and define the effective ease of transition under the Imesia action as
 
 $$\kappa_{\mathrm{eff},i} = \kappa_i(1 + \Phi_i)$$
 
@@ -19,9 +19,11 @@ $$P_i = \frac{\kappa_{\mathrm{eff},i}}{\sum_k \kappa_{\mathrm{eff},k}}$$
 
 In this form, the intrinsic transition propensity $\kappa_i$ determined by physical laws is left untouched, and only the correction from the correspondence with Imesia is layered on top. This expresses in an equation the definition of magic: "it does not rewrite physical laws, but only biases how likely transitions are to be chosen." The pre-modulation $\kappa_i$ and the post-modulation $\kappa_{\mathrm{eff},i}$ and $P_i$ are always treated as distinct.
 
+A note on the position of resonance: $\kappa_i$ is a quantity that comes from an existing physical model, while $\Phi_i$ is an evaluation obtained from the correspondence between Imesia and Tresia. [Resonance]({{< relref "/theory/resonance" >}}) is placed not as something that directly manipulates existing physical quantities, but as a principle specific to this world that acts on the mechanism deciding how likely transitions are. The multiplicative correction is one model adopted to express that principle in an equation, and it is not identical to the principle of resonance itself.
+
 In other words, the Imesia action is described by the following hierarchy.
 
-$$R_i \rightarrow \Phi_i \rightarrow \text{phenomenon-specific physical quantity}$$
+$$R_{\mathrm{e}}^{i} \rightarrow \Phi_i \rightarrow \text{phenomenon-specific physical quantity}$$
 
 ## Functional form of the action factor
 

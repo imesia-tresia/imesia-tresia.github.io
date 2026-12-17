@@ -62,4 +62,4 @@ ITAT is still under construction. Each page indicates the stage of its content u
 | Under consideration | Examined by applying existing science, but not yet established as a consequence of the theory | None at present |
 | Open problem | Not yet decided | The concrete form of the reaction |
 
-The symbols and notation used in [Formalization]({{< relref "/theory/formalization" >}}) are also still being organized.
+Note that, among the components of the degree of correspondence introduced in [Formalization]({{< relref "/theory/formalization" >}}), what each one means in the fictional world is not yet decided.

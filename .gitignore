@@ -4,6 +4,7 @@
 *.bak
 /notes/
 /note_drafts_01/
+/note_drafts_02/
 /note_build/
 
 # Agent guide files (local only)

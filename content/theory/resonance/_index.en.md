@@ -23,7 +23,7 @@ Just as resonance does not create energy from nothing, the Imesia action does no
 
 ## From strength of correspondence to weight: the tuning fork model
 
-$R_i$ is a quantity expressing the structural correspondence between Imesia and a Tresia edge; it does not by itself mean a physical weight. The relation that converts the strength of correspondence into the weight of a Tresia edge is not uniquely determined by the concept of resonance alone. So, as one **model example**, we take the normalized correlation of the vibrations $x_1(t)$ and $x_2(t)$ of two tuning forks as a concrete quantity corresponding to $R_i$.
+$R_{\mathrm{e}}^{i}$ is a quantity expressing the structural correspondence between Imesia and a Tresia edge; it does not by itself mean a physical weight. The relation that converts the strength of correspondence into the weight of a Tresia edge is not uniquely determined by the concept of resonance alone. So, as one **model example**, we take the normalized correlation of the vibrations $x_1(t)$ and $x_2(t)$ of two tuning forks as a concrete quantity corresponding to $R_{\mathrm{e}}^{i}$.
 
 $$w_i = \frac{\int x_1(t)\,x_2(t)\,\mathrm{d}t}{\sqrt{\int x_1(t)^2\,\mathrm{d}t \int x_2(t)^2\,\mathrm{d}t}}, \qquad -1 \le w_i \le 1$$
 
@@ -33,6 +33,6 @@ $$W_i = 1 + w_i, \qquad 0 \le W_i \le 2$$
 
 When $w_i = 0$, $W_i = 1$, so the state with no correction from Imesia serves as the reference. That is, in the tuning fork model we consider the three-step correspondence
 
-$$R_i \rightarrow w_i \rightarrow W_i$$
+$$R_{\mathrm{e}}^{i} \rightarrow w_i \rightarrow W_i$$
 
-Here, the range of $w_i$ and the relation $W_i = 1 + w_i$ are only a definition within the model and one example of the simplest functional form; they are not universal laws of the Imesia action. What this model shows is the structure of converting the structural correspondence $R_i$ into a quantity expressing the strength of resonance and connecting it to the weight of a Tresia edge. How this weight actually changes how likely transitions are to be chosen is defined in [Imesia Action]({{< relref "/theory/imesia-action" >}}).
+Here, the range of $w_i$ and the relation $W_i = 1 + w_i$ are only a definition within the model and one example of the simplest functional form; they are not universal laws of the Imesia action. What this model shows is the structure of converting the structural correspondence $R_{\mathrm{e}}^{i}$ into a quantity expressing the strength of resonance and connecting it to the weight of a Tresia edge. How this weight actually changes how likely transitions are to be chosen is defined in [Imesia Action]({{< relref "/theory/imesia-action" >}}).
