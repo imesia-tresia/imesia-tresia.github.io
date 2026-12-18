@@ -43,12 +43,11 @@ These are not world settings lined up at will, but different consequences predic
 
 ## Example: SCFSF within ITAT
 
-The repetition of SCFSF also occurs within a single theory. In Imesia-Tresia Action Theory (ITAT), once the basic action was defined, new questions that could not be answered by the definitions alone were required by the theory itself. For each question, we listed candidates, chose one, added it, and derived the following properties.
+The repetition of SCFSF also occurs within a single theory. In Imesia-Tresia Action Theory (ITAT), once the basic action from Imesia to Tresia was defined, a new question that could not be answered by the definitions alone was required by the theory itself: when the action takes place on the Tresia side, does anything come back to the Imesia side?
 
-- **Direction of transitions**: To the question of whether the degree of correspondence distinguishes the direction of a transition, we chose and added the definition that it refers to the destination of the transition. From this follows the character that an action from an Imesia with a destination becomes an asymmetric action, working with different weights depending on the direction of the transition.
-- **Effects on the caster**: To the question of what the action brings to the caster's side, we added the axiom of reaction and placed the hypothesis that Imesia is implemented in the brain. Further, when a concrete rule of reaction is placed as one model, it is predicted under that model that "skill development" and "entrenchment of thinking" emerge from the same rule.
+The name "resonance" suggests an action in both directions, but a reverse action does not follow from the definitions. Mathematically, the correspondence can be written from the Tresia side using the adjoint of the operator. That, however, only means a reverse map can be written; it does not mean that an action comes back in the world. Answering this question requires listing candidates and choosing which one to adopt as a principle of this world.
 
-These properties were not set from the beginning, such as "using magic makes one's thinking rigid." The theory requires a question, one answer is chosen and added, and a consequence follows. This cycle itself is the practice of SCFSF. The content of each item, and the stage of each definition, are explained in [Extensions of the Action]({{< relref "/theory/extensions" >}}).
+This question was not placed by the author as a setting from the beginning. It was required by the theory itself, as a result of defining the basic action. The theory requires a question, an answer is chosen and added, and consequences are derived from it. This cycle itself is the practice of SCFSF. What can be said mathematically about this question so far is explained in [Formulating the Reverse Direction]({{< relref "/theory/reverse" >}}).
 
 ## Handling unexpected consequences
 

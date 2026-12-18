@@ -45,7 +45,7 @@ ITAT is built in the following order, and the pages are arranged in this order.
 4. [Formalization]({{< relref "/theory/formalization" >}}): express Imesia, Tresia, and their correspondence (degree of correspondence) in equations.
 5. [Resonance]({{< relref "/theory/resonance" >}}): establish, as an axiom of this world, that the correspondence between Imesia and Tresia holds as a physical action.
 6. [Imesia Action]({{< relref "/theory/imesia-action" >}}): define the mechanism by which the degree of correspondence changes how likely transitions are to be chosen (modulation of probability).
-7. [Extensions of the Action]({{< relref "/theory/extensions" >}}): the questions required by the basic action (direction of transitions, reaction on the caster), the definitions, axioms, and hypotheses added there, and their consequences.
+7. [Formulating the Reverse Direction]({{< relref "/theory/reverse" >}}): toward a question required by the basic action (does anything come back from the Tresia side to the Imesia side?), the correspondence is expressed mathematically from the Tresia side. Whether this is an action that works in the world is not yet decided.
 
 ## Stages of content
 
@@ -55,11 +55,9 @@ ITAT is still under construction. Each page indicates the stage of its content u
 | --- | --- | --- |
 | Definition | Laid down as the foundation of the theory | Tresia and Imesia, the definition of magic, the degree of correspondence, the form of probability modulation |
 | Axiom | Accepted as a premise of this world without digging into its explanation | Resonance (existence of a physical action that relates Imesia and Tresia) |
-| Added definition or axiom | Chosen from candidates and added in response to a question the theory required. A world that chose another candidate is also possible | The degree of correspondence refers to the destination of a transition; the axiom of reaction |
-| Concrete model | A definition or axiom made concrete as a particular mathematical rule. Other rules could also be placed | The concrete rule of reaction (each time a Tresia edge is chosen, the weight of the corresponding Imesia is strengthened) |
-| Hypothesis | An assumption placed to derive consequences | Implementation of Imesia in the brain |
-| Consequence | Derived from definitions, axioms, hypotheses, and concrete models, noting the premises under which it was derived | Symmetric and asymmetric actions (under the definition that the degree of correspondence refers to the destination of a transition); the effect on equilibrium (under that definition and the assumed form of the action); skill development and entrenchment (under the concrete rule of reaction) |
+| Added definition or axiom | Chosen from candidates and added in response to a question the theory required. A world that chose another candidate is also possible | None at present |
+| Concrete model | A definition or axiom made concrete as a particular mathematical rule. Other rules could also be placed | The tuning-fork model (one example of a relation that converts the degree of correspondence into a weight on a Tresia edge) |
+| Hypothesis | An assumption placed to derive consequences | None at present |
+| Consequence | Derived from definitions, axioms, hypotheses, and concrete models, noting the premises under which it was derived | None at present |
 | Under consideration | Examined by applying existing science, but not yet established as a consequence of the theory | None at present |
-| Open problem | Not yet decided | The concrete form of the reaction |
-
-Note that, among the components of the degree of correspondence introduced in [Formalization]({{< relref "/theory/formalization" >}}), what each one means in the fictional world is not yet decided.
+| Open problem | Not yet decided | What each component of the degree of correspondence means in the fictional world; whether resonance works in both directions |

@@ -19,6 +19,8 @@ The content of this page is not a set of conclusions that follow necessarily fro
 
 Neither the interpretations nor the assumptions required for world development are derived from the theory; they are chosen by the author. Even from the same results of Fi-Sci, different worlds may unfold depending on how the interpretations and assumptions are chosen.
 
+Some items explore what fictional worlds could be considered if, in addition to the action defined in the current ITAT, a reaction from Tresia to Imesia is assumed to exist. This reaction is not derived from the current theory; it is an assumption added in order to consider developed fiction. In such items, this is stated under "Assumptions required for world development."
+
 The items are arranged in five categories: living things and evolution; natural environment and geography; culture, religion, and education; magic technology and manufacturing; and society and industry. Categories that have no items yet are left for future consideration.
 
 ## Living things and evolution
@@ -40,9 +42,9 @@ For example, consider a living thing that forms Imesia corresponding to the flow
 
 This is not about real birds or fish using magic as they are. In reality, too, there are birds, such as frigatebirds, that read the flow of the air and stay aloft for long periods while saving energy. What we consider here is the idea that, in an environment where the action of magic exists, living things might arise that have evolved to acquire, instead of or in addition to such abilities, an ability to use the reaction as information about their environment. They are not living things that control nature with magic, but living things adapted to an environment in which the action of magic exists.
 
-- **Place in Fi-Sci**: an action arises according to the correspondence between Imesia and Tresia (definition). A reaction accompanies that action (provisional understanding; where it returns, its form, and the conditions under which it arises are undecided).
+- **Place in Fi-Sci**: an action arises according to the correspondence between Imesia and Tresia (definition). For the reverse direction, from Tresia to Imesia, the current theory goes only as far as being able to write a mathematical map; whether that is an action working in the world is not decided ([Formulating the Reverse Direction]({{< relref "/theory/reverse" >}})).
 - **Interpretation (return to fiction)**: the reaction is read as something living things can receive as some kind of sensation (regardless of where or in what form it returns).
-- **Assumptions required for world development**: living things other than humans can also form Imesia (the item above). The real idea of evolution also holds in this world: if the ability to use the reaction is advantageous for survival, it is acquired through natural selection.
+- **Assumptions required for world development**: a reaction accompanies the action (an assumption added in order to consider developed fiction, not derived from the current ITAT; where it returns, its form, and the conditions under which it arises are not asked). Living things other than humans can also form Imesia (the item above). The real idea of evolution also holds in this world: if the ability to use the reaction is advantageous for survival, it is acquired through natural selection.
 - **Stage**: concept stage.
 
 ## Culture, religion, and education
@@ -75,9 +77,9 @@ If the more a person uses the same Imesia, the easier it becomes to build, then 
 
 As a use in society, rehabilitation, for example, can be imagined: a person who has lost cognitive or motor function through an accident or illness rebuilds particular information structures through training in magic.
 
-- **Place in Fi-Sci**: [skill development and entrenchment]({{< relref "/theory/extensions" >}}) (consequences derived under the concrete rule of reaction and the hypothesis of implementation of Imesia in the brain; entrenchment also adds the assumption that Imesia is normalized).
-- **Interpretation (return to fiction)**: skill development and entrenchment are read as changes in how easily Imesia can be built, and applied to human learning and to people's strengths and weaknesses.
-- **Assumptions required for world development**: the change in how easily Imesia can be built through training in magic also helps the recovery of cognitive and motor function.
+- **Place in Fi-Sci**: Imesia is a structure built inside the caster (definition). For the reverse direction, from Tresia to Imesia, the current theory goes only as far as being able to write a mathematical map; whether that is an action working in the world is not decided ([Formulating the Reverse Direction]({{< relref "/theory/reverse" >}})).
+- **Interpretation (return to fiction)**: the change in how easily Imesia can be built through repetition is applied to human learning and to people's strengths and weaknesses.
+- **Assumptions required for world development**: a reaction accompanies the action, and through that reaction, the more an Imesia is used, the easier it becomes to build (an assumption added in order to consider developed fiction, not derived from the current ITAT). The change in how easily Imesia can be built through training in magic also helps the recovery of cognitive and motor function.
 - **Stage**: concept stage.
 
 ## Magic technology and manufacturing
