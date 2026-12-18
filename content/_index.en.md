@@ -46,8 +46,8 @@ The theory derived in this "deepening" direction is the main subject of this sit
 
 Magic that hardly breaks the laws of physics cannot move objects directly, create energy, or rewrite physical laws. All it can do is make one particular outcome more likely among the several outcomes that are physically possible. ITAT describes this magic as a relationship between two information structures.
 
-- **Tresia** (遷造): the structure of states permitted by physical laws and the transitions between them. It belongs to the physical system and is independent of what the caster wishes.
-- **Imesia** (象造): the structure of states and changes that the caster envisions as "I want it to be like this." For a spell that "creates fire," Imesia is not just the result that a flame exists, but the image of the whole sequence: where, in what state, and how it changes.
+- **Tresia** (/treʒia/; 遷造): the structure of states permitted by physical laws and the transitions between them. It belongs to the physical system and is independent of what the caster wishes.
+- **Imesia** (/imeʒia/; 象造): the structure of states and changes that the caster envisions as "I want it to be like this." For a spell that "creates fire," Imesia is not just the result that a flame exists, but the image of the whole sequence: where, in what state, and how it changes.
 
 Magic is an action that makes, among the transitions that already exist in Tresia, those corresponding to Imesia more likely to be chosen. ITAT calls this action **Imesia action**, expresses the correspondence between Imesia and Tresia mathematically, and formulates how the transition propensity is biased. It then builds the theory into a crystal-growth simulation to predict what happens in a world where magic is at work.
 

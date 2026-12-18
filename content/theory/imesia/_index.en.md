@@ -5,7 +5,7 @@ weight: 2
 
 ## What is Imesia?
 
-**Imesia** (象造, shōzō; Imaginal Embedded Structural Information Architecture) is **the structure itself of states and their relations inside a subject (the caster), composed of Imesia nodes, Imesia edges, and Imesia paths**.
+**Imesia** (/imeʒia/; 象造, shōzō; Imaginal Embedded Structural Information Architecture) is **the structure itself of states and their relations inside a subject (the caster), composed of Imesia nodes, Imesia edges, and Imesia paths**.
 
 When a caster uses magic, the current state, the desired state, and the state changes assumed between them are built inside the caster as a single whole. Imesia captures this internal information as a graph structure so that it can be compared with [Tresia]({{< relref "/theory/tresia" >}}).
 

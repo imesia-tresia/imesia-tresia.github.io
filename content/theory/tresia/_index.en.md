@@ -5,7 +5,7 @@ weight: 1
 
 ## What is Tresia?
 
-**Tresia** (遷造, senzō; Transitional Embedded Structural Information Architecture) is **a structure consisting of the states allowed by physical laws and the transition relations that exist among them**. It is a structure on the side of the physical system, and it exists independently of what the caster wishes.
+**Tresia** (/treʒia/; 遷造, senzō; Transitional Embedded Structural Information Architecture) is **a structure consisting of the states allowed by physical laws and the transition relations that exist among them**. It is a structure on the side of the physical system, and it exists independently of what the caster wishes.
 
 Tresia consists of Tresia nodes, Tresia edges, and Tresia paths, which correspond to the nodes, edges, and paths of graph theory. Below, we explain them using water in a glass as an example.
 

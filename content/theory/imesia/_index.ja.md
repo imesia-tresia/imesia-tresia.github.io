@@ -5,7 +5,7 @@ weight: 2
 
 ## 象造とは
 
-**象造**（しょうぞう、**Imesia**：Imaginal Embedded Structural Information Architecture）は、**象節・象枝・象路によって構成される、主体（術者）の内部の状態とその関係の構造そのもの**です。
+**象造**（しょうぞう、**Imesia**〔イメジア〕：Imaginal Embedded Structural Information Architecture）は、**象節・象枝・象路によって構成される、主体（術者）の内部の状態とその関係の構造そのもの**です。
 
 術者が魔法を使うとき、その内部には、現在の状態、望ましい状態、そしてその間に想定される状態変化が、一つのまとまりとして構築されています。象造は、この内部の情報を、[遷造]({{< relref "/theory/tresia" >}}) と比較できるように、グラフ構造として捉えたものです。
 

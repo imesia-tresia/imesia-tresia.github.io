@@ -23,8 +23,8 @@ Therefore, this magic can neither move objects directly, rewrite physical laws, 
 
 To describe this magic, ITAT defines two information structures.
 
-- **Tresia** (遷造, senzō): a structure consisting of the states allowed by physical laws and the transition relations among them. It belongs to the physical system and is independent of the caster's wishes.
-- **Imesia** (象造, shōzō): a structure of states and their relations, built inside the caster. It represents the phenomenon the caster envisions as "I want this to happen."
+- **Tresia** (/treʒia/; 遷造, senzō): a structure consisting of the states allowed by physical laws and the transition relations among them. It belongs to the physical system and is independent of the caster's wishes.
+- **Imesia** (/imeʒia/; 象造, shōzō): a structure of states and their relations, built inside the caster. It represents the phenomenon the caster envisions as "I want this to happen."
 
 Both are defined in correspondence with the structures of graph theory.
 
