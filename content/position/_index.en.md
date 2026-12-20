@@ -26,8 +26,10 @@ In SCFSF, which of these to adopt, and how far, is chosen according to the start
 
 Hard SF puts weight on depicting the technologies and phenomena in a work so that they are consistent with real scientific knowledge. Science fantasy is a broad field that includes works in which elements of science and magic coexist; some works describe magic-like phenomena in scientific terms, as unknown physics or energy.
 
-- **What we share**: giving the phenomena in a work a consistent rationale and trying to build a world the reader finds convincing.
-- **The direction this site takes**: As a representative tendency, such works often start from the system of real science and place fictional phenomena as its extensions or exceptions ([Background: Questions from Science Fiction]({{< relref "/bkg/sf" >}})). This, however, varies greatly by work and author. This site takes the fictional phenomenon itself as the starting point and goes the other way: it derives the laws that make the phenomenon possible. Translating fictional phenomena into real laws is not a required goal.
+Some hard SF also takes fictional physical conditions themselves as the starting point and thinks them through all the way to life and civilization. Robert L. Forward's *Dragon's Egg* (1980) depicts intelligent beings that live and think about a million times faster than humans, on a neutron star whose surface gravity is about 67 billion times Earth's. Isaac Asimov's *The Gods Themselves* (1972) depicts a technology that draws seemingly limitless energy from another universe with different physical laws, and the three-sexed beings who live in that universe. Greg Egan's Orthogonal trilogy (first volume *The Clockwork Rocket*, 2011) is set in a universe where time stands on the same footing as space, and puts that universe's physics, such as a speed of light that depends on wavelength, at the center of the story. Its protagonist, Yalda, works out the laws of light in her own universe.
+
+- **What we share**: giving the phenomena in a work a consistent rationale; deriving what life and civilization look like from fictional physical conditions.
+- **The direction this site takes**: Such works are also a practice of digging up a world from fictional conditions. The difference from this site lies not in the starting point, nor in whether things are derived, but in how the process is handled. This site takes out, as a procedure, the round trip of deriving science from a fictional phenomenon (Fi→Sci), returning from that science to fiction, and revising the starting premises if needed. It also writes out separately which parts are chosen premises and which are derived consequences.
 
 ### Design theory of magic systems
 
@@ -49,6 +51,13 @@ Dougal Dixon's *After Man: A Zoology of the Future* is set on the Earth about fi
 
 - **What we share**: inferring what a world looks like from laws; and the fact that changing the conditions brings out an entirely different world.
 - **The direction this site takes**: Such attempts mainly apply known laws to new conditions. Beyond applying known laws to new conditions, this site takes a fictional phenomenon as the starting point and considers the laws needed to make that phenomenon possible. Where necessary, it adds definitions or axioms, and investigates what consequences follow from them through formalization, modeling, and computation.
+
+### Describing fictional creatures in the form of a scholarly book
+
+*Bau und Leben der Rhinogradentia* describes the Rhinogradentia ("snouters"), a fictional group of mammals with specially developed noses, in the form of a scholarly book, following the methods of comparative biology. It was published in Germany in the early 1960s. Its credited author, Harald Stümpke, is a fictional naturalist; the actual author is the zoologist Gerolf Steiner.
+
+- **What we share**: standing inside a fictional world and observing and describing fictional subjects through the eyes of that world's scholars.
+- **The direction this site takes**: Such attempts put weight on describing fictional subjects in the form of an existing discipline. This site does not stop at description: it considers the laws that make the subject possible, derives what happens in the world from them, and returns from those results to the starting point again and again.
 
 ## Attempts on the side of science and philosophy
 
@@ -99,10 +108,11 @@ The attempts we have looked at each have different aims. Some strengthen the per
 
 | Compared with | What we share | The direction of this site |
 | --- | --- | --- |
-| Hard SF and science fantasy | Giving phenomena in a work a consistent rationale | Starting from fictional phenomena, derive the laws instead |
+| Hard SF and science fantasy | Depicting a world with a consistent rationale from fictional conditions | Take out the round trip of derivation as a procedure, and write chosen premises and derived consequences separately |
 | Design theory of magic systems | Giving magic rules and limits | Consider the natural laws of a world where magic exists, and systematize the process of deriving them as a method |
 | Worldbuilding theory (Tolkien) | Treating a fictional world as consistent from within | To make that consistency hold, take the natural laws of the world themselves as the object of inquiry |
 | Inferring fictional faunas from known evolutionary processes | Inferring what a world looks like from laws | Consider the laws that make fictional phenomena possible, and investigate their consequences through formalization and computation |
+| Describing fictional creatures in the form of a scholarly book | Standing inside the world and describing through a scholar's eyes | Going beyond description to derive laws, and returning to the starting point again and again |
 | Philosophy of science | Asking about settings versus laws, explanation and prediction | Referring to those discussions, build a concrete theoretical system in a fictional world |
 | Science that uses models | Understanding an object with models and computation | Make the object of the models a fictional world and its theory |
 | Thought experiments | Reasoning from assumptions to consequences | Develop the reasoning into formalization, models, and computation, and grow it into a system |
@@ -122,3 +132,5 @@ This site proposes stepping away from treating the laws of real science as absol
 The laws derived in this way do not merely explain the original phenomena. Phenomena, conditions, and properties of the world that were not anticipated at first may also be derived from them. And these can become new starting points for further inquiry. Rather than the author deciding everything about the world from the start, we excavate the world that is derived. From fictional phenomena and constraints (Fiction), we consider and derive the science that makes them possible (Science), and from the derived laws we explore the possibilities of the world (Fiction). Taking the world derived in this way as the next starting point and continuing the inquiry deepens the correspondence between fiction and science and brings the whole closer to a self-consistent system. This is Self-Consistent Fiction-Science-Fiction (SCFSF) ([SCFSF Methodology]({{< relref "/methodology" >}})).
 
 The attempt to think about fictional phenomena with the methods of science has itself been made in many places, in creative writing and in scholarship. Among them, this site chooses the direction of standing inside a fictional world and deriving that world's science from its phenomena, as a frontier, a field we consider not yet sufficiently explored, and presents both a method and a worked example.
+
+It is also an attempt to take the digging up of worlds that earlier works have practiced, draw it out as a method of round trips between fiction and science, and shape it so that anyone can dig up a world of their own. The world shown on this site is only one example. Even starting from the same phenomenon, the world each author arrives at may differ, depending on what they ask and which hypotheses they choose.
