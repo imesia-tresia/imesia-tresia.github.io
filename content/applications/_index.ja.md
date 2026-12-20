@@ -1,5 +1,6 @@
 ---
-title: "Applications"
+title: "応用（Applications）"
+description: "象造遷造作用論（ITAT）を結晶成長のシミュレーションに組み込み、遷移の選ばれやすさを変える作用が、結晶の模様をどう変えるのかを確かめます。"
 toc: false
 ---
 

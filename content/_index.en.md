@@ -1,5 +1,6 @@
 ﻿---
 title: "Imesia-Tresia Action Theory"
+description: "What if a world where magic is real had a science of its own? This site introduces SCFSF, a method for deriving the natural laws of a fictional world from a fictional phenomenon and digging up the world those laws lead to, together with its worked example, Imesia-Tresia Action Theory (ITAT)."
 ---
 
 **How would you create a fictional world?**

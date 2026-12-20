@@ -1,5 +1,6 @@
 ﻿---
 title: "Imesia-Tresia Action Theory"
+description: "魔法が実在する架空世界に、その世界なりの科学があるとしたら。架空現象から自然法則を導き、その法則から世界を「発掘」していく方法論 SCFSF と、その実践例である象造遷造作用論（Imesia-Tresia Action Theory, ITAT）を紹介します。"
 ---
 
 **あなたなら、どのように架空世界を創造しますか？**

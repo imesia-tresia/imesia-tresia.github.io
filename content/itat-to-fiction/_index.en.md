@@ -1,5 +1,6 @@
 ---
 title: "Considerations on ITAT and the Return to Fiction"
+description: "What appears when a derived theory is brought back into its fictional world? This page follows how new questions and new fiction arise from ITAT."
 ---
 
 ## The role of this chapter

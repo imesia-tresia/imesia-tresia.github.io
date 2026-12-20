@@ -1,6 +1,7 @@
 baseURL = 'https://imesia-tresia.org/'
 title = 'Imesia-Tresia Action Theory'
 theme = 'hextra'
+enableRobotsTXT = true
 
 defaultContentLanguage = 'ja'
 defaultContentLanguageInSubdir = false
@@ -12,12 +13,16 @@ defaultContentLanguageInSubdir = false
     locale = 'ja'
     title = 'Imesia-Tresia Action Theory'
     weight = 1
+    [languages.ja.params]
+      description = '魔法が実在する架空世界に、その世界なりの科学があるとしたら。架空現象から自然法則を導き、その法則から世界を「発掘」していく方法論 SCFSF と、その実践例である象造遷造作用論（Imesia-Tresia Action Theory, ITAT）を紹介します。'
 
   [languages.en]
     label = 'English'
     locale = 'en'
     title = 'Imesia-Tresia Action Theory'
     weight = 2
+    [languages.en.params]
+      description = 'What if a world where magic is real had a science of its own? This site introduces SCFSF, a method for deriving the natural laws of a fictional world from a fictional phenomenon and digging up the world those laws lead to, together with its worked example, Imesia-Tresia Action Theory (ITAT).'
 
 # メニューは言語ごとに定義する
 [[languages.ja.menus.main]]

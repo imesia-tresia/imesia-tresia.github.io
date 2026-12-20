@@ -1,5 +1,6 @@
 ---
 title: "Background and Problem Statement"
+description: "How have fantasy and science fiction handled the natural laws of their worlds? This page sets out the starting point of the site: thinking about those laws from inside the world rather than setting them from outside."
 toc: false
 ---
 

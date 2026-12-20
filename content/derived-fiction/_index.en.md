@@ -1,5 +1,6 @@
 ---
 title: "Fictional Worlds Derived from the Theory"
+description: "The fictional world that opens up beyond ITAT: possible organisms, cultures, technologies and industries, each shown with the assumptions it needs."
 ---
 
 ## Position of this page

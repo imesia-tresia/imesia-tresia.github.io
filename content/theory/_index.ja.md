@@ -1,5 +1,6 @@
 ---
-title: "Theory"
+title: "理論（Theory）"
+description: "象造遷造作用論（ITAT）の理論。術者の思い描く象造（Imesia）と、物理系の遷造（Tresia）との対応から、魔法が遷移の選ばれやすさをどう変えるのかを定式化します。"
 toc: false
 ---
 

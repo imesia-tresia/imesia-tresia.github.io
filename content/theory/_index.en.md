@@ -1,5 +1,6 @@
 ---
 title: "Theory"
+description: "The theory of Imesia-Tresia Action Theory (ITAT). From the correspondence between the caster's Imesia and a physical system's Tresia, it formalizes how magic changes which transitions tend to be chosen."
 toc: false
 ---
 

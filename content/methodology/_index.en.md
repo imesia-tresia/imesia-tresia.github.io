@@ -1,5 +1,6 @@
 ---
 title: "Self-Consistent Fiction-Science-Fiction (SCFSF)"
+description: "SCFSF (Self-Consistent Fiction-Science-Fiction) is a method in which a fictional phenomenon and its conditions are defined first, and the natural science of that fictional world is then derived. Different choices of hypotheses and different depths of exploration can lead to different worlds."
 toc: false
 ---
 

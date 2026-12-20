@@ -1,5 +1,6 @@
 ---
 title: "Applications"
+description: "ITAT applied to a crystal-growth simulation: how an action that changes which transitions tend to be chosen changes the patterns a crystal forms."
 toc: false
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "The Starting Point: Magic Obedient to Physical Laws"
+description: "How Imesia-Tresia Action Theory (ITAT) began from a single fictional phenomenon, \"magic obedient to physical laws\": the conditions placed on that magic and the questions they raised."
 ---
 
 ## Position of this page
