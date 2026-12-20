@@ -5,7 +5,7 @@ weight: 3
 
 ## Science in fictional worlds
 
-Pursuing these questions further leads to the idea that we can think about science within the very world depicted in a work of fiction. On this site, we call this **Fiction Science** (**FS**).
+Pursuing these questions further leads to the idea that we can think about science within the very world depicted in a work of fiction. On this site, we call this **Fiction Science** (**Fi-Sci**).
 
 Science in the real world is a system for describing observed phenomena, clarifying the relationships among them, and explaining and predicting phenomena that occur under given conditions. In a fictional world, by contrast, one can freely set up matter, energy, life, interactions, and so on that do not exist in reality. Yet the moment they are introduced, phenomena different from those of the real world may arise in that world.
 

@@ -34,7 +34,7 @@ This does not reject worldbuilding, which builds up a world's settings and keeps
 
 We call this method **Self-Consistent Fiction-Science-Fiction** (**SCFSF**).
 
-We derive the natural science of a world from a fictional phenomenon (Fi→Sci), then return to the fiction and consider what that science brings to the original world (Sci→Fi). This single round trip is **Fiction-Science-Fiction** (**Fi-Sci-Fi**), and SCFSF repeats this round trip, deepening the correspondence between fiction and science and bringing the whole closer to a self-consistent system. The fictional natural science derived in this way is called **Fiction Science** (**FS**).
+We derive the natural science of a world from a fictional phenomenon (Fi→Sci), then return to the fiction and consider what that science brings to the original world (Sci→Fi). This single round trip is **Fiction-Science-Fiction** (**Fi-Sci-Fi**), and SCFSF repeats this round trip, deepening the correspondence between fiction and science and bringing the whole closer to a self-consistent system. The fictional natural science derived in this way is called **Fiction Science** (**Fi-Sci**).
 
 With the same method, loosening the conditions widens a world, and tightening them deepens it.
 
@@ -58,8 +58,14 @@ As the theory is pursued, questions that were not considered at first arise from
 
 - [Background]({{< relref "/bkg" >}}): questions that arose from fantasy and science fiction
 - [SCFSF Methodology]({{< relref "/methodology" >}}): the method of deriving natural science and worlds from phenomena, and the floating island example
+- [The Starting Point: Magic Obedient to Physical Laws]({{< relref "/initial-fiction" >}}): the fictional phenomenon ITAT began from, and the conditions placed on it
 - [Theory]({{< relref "/theory" >}}): definitions and structure of Imesia-Tresia Action Theory (ITAT)
 - [Applications]({{< relref "/applications" >}}): models and simulations that incorporate ITAT
+- [Considerations on ITAT and the Return to Fiction]({{< relref "/itat-to-fiction" >}}): how a derived theory is brought back into its fictional world
+- [Fictional Worlds Derived from the Theory]({{< relref "/derived-fiction" >}}): possible organisms, cultures, technologies and industries beyond ITAT
+- [Stories]({{< relref "/stories" >}}): short stories set in the world of ITAT
+- [Various Fictional Phenomena]({{< relref "/phenomena" >}}): examples, independent of ITAT, of thinking about the natural science behind phenomena such as floating islands
+- [Position and Comparison]({{< relref "/position" >}}): how this approach relates to existing works and methods
 
 ITAT is a theory still under construction. Each page distinguishes established definitions from content that is still a hypothesis or under consideration.
 
@@ -67,6 +73,8 @@ ITAT is a theory still under construction. Each page distinguishes established d
 
 You do not have to use this method to build a fictional world. There is no need to be faithful to physical laws, nor to give every setting a theoretical basis. Even a world that holds contradictions is a living world if there are stories that could only be born there. SCFSF is not the only way, but one possibility.
 
-Still, if "deriving a world from a phenomenon" interests you, try it with a floating island, with magic, or with a phenomenon no one has imagined yet. Stand inside that world, and think about what happens there.
+And even with SCFSF, there is not just one world to arrive at. On this site, magic is defined as something that breaks almost no physical law and only makes some of the possible outcomes more likely to be chosen. Had magic been defined in a different way and its world dug up from there, a completely different world would have opened up. What you ask, which hypotheses you choose, and how deep you dig all change the world you arrive at. And once you choose the laws of that world, those laws go on to decide what happens next. A world found this way is your own fictional world, born from your own choices and the thinking built up on them.
+
+Still, if "deriving a world from a phenomenon" interests you, try it with a floating island, with magic, or with a phenomenon no one has imagined yet. Stand inside that world, and think about what happens there. What you find there may be a world that only you could reach.
 
 [Next: Background]({{< relref "/bkg" >}})

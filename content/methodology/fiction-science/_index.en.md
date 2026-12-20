@@ -5,23 +5,23 @@ weight: 2
 
 ## What is Fiction Science?
 
-On this site, the natural science specific to a world, derived from fictional phenomena and constraints, is called **Fiction Science** (**FS**). The stage of going from fiction to science is called **Fi-Sci**.
+On this site, the natural science specific to a world, derived from fictional phenomena and constraints, is called **Fiction Science** (**Fi-Sci**). The stage of going from fiction to science is written **Fi→Sci** (the stage of deriving a fictional natural science from fiction).
 
-## The Fi-Sci procedure
+## The Fi→Sci procedure
 
-FS is derived by the following procedure.
+Fi-Sci is derived by the following procedure.
 
 1. **Considering the initial state**: Give a fictional phenomenon and constraints, and consider what physical laws hold in that world.
 2. **Narrowing down additional settings**: Sort out what can be explained by the existing conditions and physical laws and what cannot. List and narrow down candidates for new actions or conditions required to make the unexplained parts possible.
 3. **Choosing additional settings**: Choose one or more candidates, add them as new conditions, and consider the physical laws again.
 
-"Derivation" here does not mean determining a unique natural law from a phenomenon. It means moving forward while narrowing down, comparing, and choosing among candidates. Also, settings added along the way are not free "settings"; they are required by the FS derived so far, and the choices themselves are constrained by that FS.
+"Derivation" here does not mean determining a unique natural law from a phenomenon. It means moving forward while narrowing down, comparing, and choosing among candidates. Also, settings added along the way are not free "settings"; they are required by the Fi-Sci derived so far, and the choices themselves are constrained by that Fi-Sci.
 
 ### Distinguishing introduction from derivation
 
-Two kinds of things appear in this procedure. One is the definitions and axioms chosen from candidates and added, that is, what is **introduced**. The other is the consequences logically derived from them, that is, what is **derived**. What is introduced is the result of a choice, in the sense that choosing another candidate would make another world possible. What is derived is the result of the premises one has placed. In SCFSF, these two are written separately and not confused. Moreover, what is introduced is not free. Existing natural laws such as the conservation of energy may be adopted as constraints, or a system different from real laws may be considered; in either case, consistency is required with the starting phenomenon and its constraints, and with the FS derived so far.
+Two kinds of things appear in this procedure. One is the definitions and axioms chosen from candidates and added, that is, what is **introduced**. The other is the consequences logically derived from them, that is, what is **derived**. What is introduced is the result of a choice, in the sense that choosing another candidate would make another world possible. What is derived is the result of the premises one has placed. In SCFSF, these two are written separately and not confused. Moreover, what is introduced is not free. Existing natural laws such as the conservation of energy may be adopted as constraints, or a system different from real laws may be considered; in either case, consistency is required with the starting phenomenon and its constraints, and with the Fi-Sci derived so far.
 
-## Example: Fi-Sci of the floating island
+## Example: Fi→Sci of the floating island
 
 Using the phenomenon placed in [Fiction World]({{< relref "/methodology/fiction-world" >}}), "an island is floating, and to people living on the ground it appears to stand still," we illustrate the procedure.
 
@@ -42,7 +42,7 @@ In response to this requirement, we list the following eight candidates.
 7. A metastable gravitational field
 8. A singular effect such as a dimensional rift
 
-These are not settings the author lined up intentionally; they are candidates in response to the demand from Fi-Sci, "what setting is needed to explain what?" Each candidate can be sorted by how far it can be broken down and explained by existing science, or whether it must be accepted as an axiom of the world.
+These are not settings the author lined up intentionally; they are candidates in response to the demand from Fi→Sci, "what setting is needed to explain what?" Each candidate can be sorted by how far it can be broken down and explained by existing science, or whether it must be accepted as an axiom of the world.
 
 ### 3. Adopting the metastable gravitational field
 
@@ -71,4 +71,4 @@ What kinds of worlds are predicted from the laws and parameters derived in this 
 
 ## Relationship to ITAT
 
-Imesia-Tresia Action Theory (ITAT), the main subject of this site, is an FS derived by Fi-Sci from the fictional phenomenon "magic obedient to physical laws." It is not presented as an optimal or unique solution, but positioned as one model case of building an FS. See [Theory]({{< relref "/theory" >}}) for details.
+Imesia-Tresia Action Theory (ITAT), the main subject of this site, is a Fi-Sci derived by Fi→Sci from the fictional phenomenon "magic obedient to physical laws." It is not presented as an optimal or unique solution, but positioned as one model case of building a Fi-Sci. See [Theory]({{< relref "/theory" >}}) for details.
